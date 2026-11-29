@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-11-29T07:30:47Z-CFB",
+   "time": "2026-11-29T07:30:47Z",
+   "league": "CFB",
+   "kind": "final",
+   "title": "ACT NOW: The AI-LOX 3000 Lays 13.5 With Hawai'i, Loses $130.00, and Throws in a Free 12.9-Point Miss",
+   "text": "Are you tired of winning money? Do you have a nagging feeling that your bankroll is too healthy? Then pull up a chair, because it's the AI-LOX 3000, and Rich bet nothing today, so the shame is on the house!\n\n**AI-LOX:**\n- LOST -$130.00: Hawai'i -13.5 over Sacramento State. Final: Hawai'i 16, Sacramento State 13. That's a three-point win, folks, and it came up 10.5 short of the number. $130.00 staked to win $116.07, and it delivered a big fat nothing. The record: 0-1-0, net -$130.00. But wait, there's less!\n\nHawai'i won the game and still got its ass kicked at the window. That's a feature, not a bug.\n\n**THE MODEL:**\nNow how about the score predictor? 53 of 53 games are final, and it picked the winner in 37 of 53. Sounds great, right? Hold your horses, sparky:\n\n- Against the spread: 23-29. A coin flip would be embarrassed to be associated with that.\n- Totals: 24-27. Consistently mediocre!\n- Average miss on the final margin: 12.9 points. Order now and we'll miss by even more!\n\nClosest call: Louisiana 40, Georgia State 38. The model had 29-27. Even our best work was off by eleven points a side, and we're calling that a win.\n\nWorst miss: Coastal Carolina 10, James Madison 66. The model had 19-35. James Madison hung 66 on them like it was settling a personal grudge, and our model said 35. Operators are standing by to laugh at you.\n\n**STILL TO COME:**\nDon't touch that dial! The AI-LOX has two more unders left in the box:\n- UNDER 41.5, SEA @ SF, Sunday 4:25 PM EST: $61.00 to win $53.98.\n- UNDER 38.5, LV @ CLE, Sunday 8:20 PM EST: $69.00 to win $62.73.\n\nBetting two unders on a Sunday is a bold way to ask for a Raiders-Browns slog and a punt-fest. Results not typical. Side effects include screaming at a kicker. Void where common sense is present.",
+   "style": "a late-night infomercial host selling the model"
+  },
+  {
    "id": "2026-11-28T15:00:47Z-CFB",
    "time": "2026-11-28T15:00:47Z",
    "league": "CFB",
@@ -489,13 +498,6 @@
    "league": "NFL",
    "title": "Sunday Night Halftime: The Seahawks have the Chiefs in Seattle Slew-n' mode, 10-0, and your parlay is gasping for air!",
    "text": "**MY BETS:** 2-2 settled, up $17.25 on $124.74. PIT/NO Under 42.5 cashed $40 (16-10, steel-cage snoozer, whoop!) and Giants +10.5 won outright in OT, 27-21. Crown that man. Then the TB/CAR Under 45.5 got Buc-ed sideways, 43-13, and the 3-leg parlay went 0-for-3. Three legs, zero hits. That's not a parlay, Rich, that's a donation receipt.\n\n**THE BIG ONE:** the 4-leg overs ($24.99 to win $347.11) is 3-for-3, with SF/ATL over 48.5 sneaking in by HALF A POINT. Now it's all on KC/SEA Over 42.5, and it's 0-10 at the half, on pace for 20. It needs 33 in the second half. Patrick Ma-HOMELESS has zero points. Rumblin', bumblin', stumblin'.\n\n**AI-LOX:** 1-1, down $5.91 at the suggested $65 stakes. You rode both and still made $20.20 because you got better numbers. The student beat the teacher.\n\n**THE MODEL:** 11 of 12 final. Winners 7/11, vs the spread 5-6, totals 8-3 (not bad!). Closest call: CLE 27-24 TEN, model said 21-18, nailed the margin. Worst miss: the computer had Carolina winning 21-19. Tampa won 43-13. Unplug it, mail it to Charlotte. Tonight it had KC 23-22. KC has zero.\n\n**SECOND HALF:** you need 33+ points of fireworks, back-back-back-back, or you give back $24.99 and finish up $7.74 net. That's why they play the games."
-  },
-  {
-   "id": "2026-10-25T23:37:03Z-NFL",
-   "time": "2026-10-25T23:37:03Z",
-   "league": "NFL",
-   "title": "Afternoon catch-up: the early AND late windows, all in one, because the computer forgot to ring the doorbell!",
-   "text": "**MY BETS: 2-2, +$17.25 on the day.** He could... go... all... the... way... to the window, twice! The **Steelers-Saints under** cashed (+$40), and **Giants +10.5** didn't just cover, the G-Men won outright 27-21 in overtime. Whoop!\n\nNow the Carolina Experience. Rich took **Panthers -2.5** in a 3-leg parlay *and* the **Bucs-Panthers under**. Tampa Bay hung **43** on them, 43-13. The under lost by 10.5, the parlay died on that leg, and the Jets leg didn't make it either. Rumblin', bumblin', stumblin'... right off a cliff. Betting both sides of the Panthers is like buying two tickets on the Titanic.\n\n**The 4-leg overs combo is ALIVE, 3 for 3:**\n- Giants-Texans 48 (needed 43)\n- Browns-Titans 51 (needed 37)\n- 49ers-Falcons **49 (needed 48.5)**. By half a point! That's why they play the games!\n\n**All that's left: Chiefs-Seahawks over 42.5 tonight, for $372.10.**\n\n**AI-LOX: 1-1, -$5.91.** The computer liked the same Bucs-Panthers under. Somebody check its wiring.\n\n**THE MODEL:** 6 of 10 winners, 6-4 vs the spread, 6-4 on totals, missing margins by 10.1 points on average. Closest call: Browns 27-24 (model had 21-18). Worst miss: it had **Carolina winning 21-19**. Instead it was 43-13. Unplug it, plug it back in, see if that helps.\n\n**Tonight:** your $372 needs 43 points out of Kansas City and Seattle. Halftime report at 8:50."
   }
  ],
  "auto": {
@@ -601,12 +603,13 @@
    ]
   },
   "2026-11-28": {
-   "n": 1,
-   "last": "2026-11-28T15:00:47Z",
-   "fp": "|0",
-   "fpBets": "",
+   "n": 2,
+   "last": "2026-11-29T07:30:47Z",
+   "fp": "2026-11-28|401864547|cfb_tz_home_lateL|53",
+   "fpBets": "2026-11-28|401864547|cfb_tz_home_lateL",
    "kinds": [
-    "preview"
+    "preview",
+    "final"
    ]
   }
  }
