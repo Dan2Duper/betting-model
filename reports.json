@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-04T15:00:47Z-CFB",
+   "time": "2026-12-04T15:00:47Z",
+   "league": "CFB",
+   "kind": "preview",
+   "title": "Cold Case Friday: Rich Has No Bets, AI-LOX Has Two Suspects, and Both Smell Like Unders",
+   "text": "**MY BETS:**\n- Nothing. Rich has no real money on the board today. Zero bets. The suspect has an airtight alibi: he's a coward.\n\n**AI-LOX:**\nWelcome back to the show. Tonight's case file is thin, so let's walk through the evidence. AI-LOX has two pending picks, $130.00 staked in total, and not one of them has kicked off.\n\n- Louisiana Tech +3 at Georgia Southern, $105.00 to win $97.22, 7:00 PM EST. Exhibit A. This is the big stake, and it's on an underdog getting a field goal. Louisiana Tech doesn't have to win. It just has to lose by 2 or fewer, or win outright. That's a low bar, and Tech has tripped over lower ones.\n- UNDER 57.5 in San Diego State at Boise State, $25.00 to win $22.73, 8:00 PM EST. Exhibit B. The machine is calling for a defensive grind in a game with a total of 57.5. The stake is only $25.00, so the model clearly doesn't trust its own work. Neither do I.\n\nRecord so far is 0-0-0, net +$0.00. A clean sheet. Nobody has been caught yet.\n\n**THE MODEL:**\nZero of 4 modeled games are final. The model has picked 0 winners, gone 0-0 against the spread and 0-0 on totals, and its average miss is 0.0 points. That's a perfect record, and perfect records are always the ones that fall apart under questioning.\n\n**STILL TO COME:**\nThe weekend docket is stacked with the model's favorite crime, the under.\n\n- Miami -3 vs. Wake Forest, 12/5, $130.00 to win $116.07. That's the biggest stake of the weekend, and it's on a favorite.\n- LAC @ TB under 41.5, $34.00 to win $29.82\n- CIN @ CLE under 42.5, $16.00 to win $15.38\n- WAS @ TEN under 43.5, $5.00 to win $4.42\n- MIA @ DEN under 36.5, $35.00 to win $30.97\n- HOU @ PIT under 37.5, $40.00 to win $37.38\n\nThat's five NFL unders. The model wants to watch grown men punt for an entire Sunday. Stay tuned, and don't talk to the cops.",
+   "style": "a true-crime podcast host walking through the evidence"
+  },
+  {
    "id": "2026-11-30T04:30:47Z-NFL",
    "time": "2026-11-30T04:30:47Z",
    "league": "NFL",
@@ -497,79 +506,9 @@
    "league": "NFL",
    "title": "Monday Night Halftime: The Cowboys Are Rumblin', the Eagles Are Stumblin', and the Computer Is Sweatin'!",
    "text": "The scoreboard has thawed (data as of 8:51 PM CT). Halftime in Philly: Dallas 20, Philadelphia 14.\n\n**MY BETS:** 0-0, $0.00 on $0.00 staked. Nothing in the tracker tonight. Rich is sitting this one out with zero chips on the table, which might be the sharpest move anybody makes all night. Whoop!\n\n**AI-LOX:** None tonight. The computer passed too, so neither of you has any money in the fire.\n\n**THE MODEL:** One game, and it's live. The computer called a coin flip: Philly 24, Dallas 24 (Eagles by a tenth of a point; likeliest score 27-24 Philly).\n- Winner: Philly's down 6, so the pick is losing. The Dallas \"Cow-Tipping\" Cowboys are rumblin', bumblin', stumblin' all over the computer's Eagles.\n- Spread: Philly +6.5 is hanging on by a hair, covering by 0.5.\n- Total: the model said under 56.5 (it had 47.5). It's 34 at the half, on pace for 68. The under isn't dead yet, but it's in the ICU. The computer had this one as a defensive snoozer. Somebody check its batteries.\nNo finals yet, so there's no closest call or worst miss.\n\n**SECOND HALF:** Nothing riding for Rich. The computer needs Philly to keep it within 6, and both defenses to remember they're on the field. That's why they play the games!"
-  },
-  {
-   "id": "2026-10-27T01:51:17Z-NFL",
-   "time": "2026-10-27T01:51:17Z",
-   "league": "NFL",
-   "title": "Monday Night Halftime Report: The Scoreboard Is Frozen Solid Like a Philly Pretzel in January!",
-   "text": "Scoreboard's on ice, folks: the data's frozen at 7:25 AM CT, before Cowboys at Eagles even kicked. Rich, open the Bet Tracker app and thaw this thing out! Here's what's on file.\n\n**MY BETS:** 0-0, $0.00 on $0.00 staked tonight. Not one bet in the tracker. Either Rich sat this one out like a sensible adult, or he's betting from the couch and not reporting it. Rich, we see you. Whoop!\n\n**AI-LOX:** No picks tonight. The computer looked at Dallas-Philly and said \"I'll pass.\" For once, the computer showed some restraint.\n\n**THE MODEL:** One game on the board, still showing pregame on the frozen data: Dallas \"America's Team, America's Heartbreak\" Cowboys 24, Philadelphia \"Fly, Eagles, Fly-by-Night\" 22 (most likely score 23-20). So the computer takes Dallas outright, but says Philly +4.5 covers (model has them losing by only 2.6). Total: model 45.8 vs a 43.5 line, so it leans over... even though its own Monday-night-under flag is waving. The computer is arguing with itself, folks. Back-back-back-back to the drawing board! No finals yet, so no closest call or worst miss.\n\n**SECOND HALF:** Nothing riding, so Rich just needs to open the app and keep the computer honest. That's why they play the games!"
   }
  ],
  "auto": {
-  "2026-11-19": {
-   "n": 1,
-   "last": "2026-11-20T02:12:27Z",
-   "fp": "|0",
-   "fpBets": "",
-   "kinds": [
-    "update"
-   ]
-  },
-  "2026-11-20": {
-   "n": 3,
-   "last": "2026-11-21T05:45:47Z",
-   "fp": "2026-11-20|401856869|cfb_wind_underL,2026-11-20|401864542|cfb_wind_underL|6",
-   "fpBets": "2026-11-20|401856869|cfb_wind_underL,2026-11-20|401864542|cfb_wind_underL",
-   "kinds": [
-    "preview",
-    "update",
-    "final"
-   ]
-  },
-  "2026-11-21": {
-   "n": 10,
-   "last": "2026-11-22T11:05:03Z",
-   "fp": "mine|CFB|401856754|ml|1795297781878|0W,mine|CFB|401856866+401858533+401856754+401858535|parlay|1795297334860|0L,mine|CFB|401856866|spread|1795296997882|0L,mine|CFB|401856870|total|1795313518951|0W,mine|CFB|401856872+401856872|parlay|1795313444700|0W,mine|CFB|401858302|total|1795308233824|0W,mine|CFB|401858307+401858307|parlay|1795308109429|0L,mine|CFB|401858308|ml|1795308111909|1L,mine|CFB|401858528|ml|1795297783490|2W,mine|CFB|401858533|spread|1795296371564|1W,mine|CFB|401858535|ml|1795297782662|1W|54",
-   "fpBets": "mine|CFB|401856754|ml|1795297781878|0W,mine|CFB|401856866+401858533+401856754+401858535|parlay|1795297334860|0L,mine|CFB|401856866|spread|1795296997882|0L,mine|CFB|401856870|total|1795313518951|0W,mine|CFB|401856872+401856872|parlay|1795313444700|0W,mine|CFB|401858302|total|1795308233824|0W,mine|CFB|401858307+401858307|parlay|1795308109429|0L,mine|CFB|401858308|ml|1795308111909|1L,mine|CFB|401858528|ml|1795297783490|2W,mine|CFB|401858533|spread|1795296371564|1W,mine|CFB|401858535|ml|1795297782662|1W",
-   "kinds": [
-    "preview",
-    "update",
-    "update",
-    "update",
-    "update",
-    "update",
-    "update",
-    "update",
-    "update",
-    "final"
-   ]
-  },
-  "2026-11-22": {
-   "n": 7,
-   "last": "2026-11-23T02:57:57Z",
-   "fp": "mine|NFL|401873072|spread|1795346164868|3W,mine|NFL|401873073|spread|1795346164868|4W,mine|NFL|401873074+401873072+401873073+401873077|parlay|1795346164867|1L,mine|NFL|401873074|spread|1795346164868|2L|10",
-   "fpBets": "mine|NFL|401873072|spread|1795346164868|3W,mine|NFL|401873073|spread|1795346164868|4W,mine|NFL|401873074+401873072+401873073+401873077|parlay|1795346164867|1L,mine|NFL|401873074|spread|1795346164868|2L",
-   "kinds": [
-    "preview",
-    "update",
-    "update",
-    "update",
-    "update",
-    "update",
-    "update"
-   ]
-  },
-  "2026-11-23": {
-   "n": 2,
-   "last": "2026-11-24T04:30:47Z",
-   "fp": "2026-11-23|2026_11_CIN_WAS|nfl_wind_under_10_14W,mine|NFL|401873078|spread|1795402646691|0L|1",
-   "fpBets": "2026-11-23|2026_11_CIN_WAS|nfl_wind_under_10_14W,mine|NFL|401873078|spread|1795402646691|0L",
-   "kinds": [
-    "preview",
-    "final"
-   ]
-  },
   "2026-11-25": {
    "n": 3,
    "last": "2026-11-26T04:30:06Z",
@@ -627,6 +566,15 @@
     "preview",
     "update",
     "final"
+   ]
+  },
+  "2026-12-04": {
+   "n": 1,
+   "last": "2026-12-04T15:00:47Z",
+   "fp": "|0",
+   "fpBets": "",
+   "kinds": [
+    "preview"
    ]
   }
  }
