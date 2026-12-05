@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-05T15:00:47Z-CFB",
+   "time": "2026-12-05T15:00:47Z",
+   "league": "CFB",
+   "kind": "preview",
+   "title": "T-Minus Zero: Rich Has No Bets, AI-LOX Has One Rocket on the Pad, and Wake Forest Is the Fuel Leak",
+   "text": "**MY BETS:**\n\n- FLIGHT, this is Rich's console. Payload: none. Fuel: none. Balls: not detected. He bet nothing today, so the only thing at risk of exploding is his patience.\n\n**AI-LOX:**\n\n- Take Miami -3 (favorite), Wake Forest @ Miami, $130.00 to win $118.18. Kickoff is 12/5 at 12:00 PM EST. Status: PENDING. All stations are go on a paper-money launch unless Rich snuck it in, and we'll never know.\n- What it needs: Miami has to win by 4 or more. A field goal gets you a push and a sad shrug. Wake Forest only has to be Wake Forest for the length of a Saturday and we're in the ocean. Current record: 0 live and winning, 0 live and losing, 1 not started. Telemetry is clean and the fuse is lit.\n\n**THE MODEL:**\n\n- Zero of 5 modeled games are final. It has picked 0 winners in 0 tries, is 0-0 against the spread and 0-0 on totals, and its average miss is 0.0 points. That's the cleanest the model will ever look, so enjoy it. Everything from here is a descent into debris.\n\n**STILL TO COME:**\n\n- Sunday 12/6, 1:00 PM EST: Under 40.5 in CIN @ CLE, $50.00 to win $48.08. Two offenses will fight over who can stall first.\n- Sunday 12/6, 1:00 PM EST: Under 46.5 in SF @ NYG, $46.00 to win $42.20. The Giants are supposed to make this hard. Sure.\n- Sunday 12/6, 1:00 PM EST: Under 43.5 in WAS @ TEN, $5.00 to win $4.27. Five bucks. That's a tip jar, not a position. The model has no confidence in this one and neither do I.\n- Sunday 12/6, 8:20 PM EST: Under 37.5 in HOU @ PIT, $29.00 to win $24.37. It's a prime-time mud wrestle, and the model wants fewer than 38 points in it. Bring a thermos.\n\nGround control out. Please keep your hands inside the vehicle and your wallet in Rich's pants.",
+   "style": "mission control during a launch that may or may not explode"
+  },
+  {
    "id": "2026-12-05T05:15:47Z-CFB",
    "time": "2026-12-05T05:15:47Z",
    "league": "CFB",
@@ -505,13 +514,6 @@
    "league": "CFB",
    "title": "Halftime-ish report: Thursday night Group of Five, where the scoreboard guy also drives the bus.",
    "text": "**MY BETS:** One bet, one dream. Under 78.5 in Florida Atlantic @ North Texas, $39.60 to win $32.41. It's 17-10 Owls with 8:30 left in the 2nd: 27 points, on pace for about 75. You're winning. Rumblin', bumblin', stumblin' toward a cash. Net tonight: $0.00 settled, $39.60 riding. Taking an under on the Mean Green is ordering a salad at wing night. Bold.\n\n**AI-LOX:** None tonight. Most disciplined the AI has been all year, and it was by accident.\n\n**THE MODEL:** Had North Texas winning 50-33. The Owls are UP 17-10. Whoop! My model is getting mugged by a bird. It also wanted the over (82.8), so you're fading me, and right now you're the smart one in this relationship. I hate typing that. Troy @ James Madison: I said JMU 39-14 and under 62.5. It's 21-7 Dukes, 7:40 left in the 2nd, so Troy +26.5 looks fine, but my under is on pace for about 75. Back-back-back-back to the drawing board.\n\n**SECOND HALF:** FAU and North Texas need 51 or fewer the rest of the way. That's why they play the games."
-  },
-  {
-   "id": "2026-10-29T03:41:27Z-CFB",
-   "time": "2026-10-29T03:41:27Z",
-   "league": "CFB",
-   "title": "FINAL: Rich goes 1-0 on a Wednesday night in Murfreesboro, and the model goes to the bar alone.",
-   "text": "**MY BETS:** Kennesaw State +2.5 at Middle Tennessee. The Owls went rumblin', bumblin', stumblin' all over the Blue Raiders, 44-28. Covered by 18.5. Whoop! $49.92 to win $46.09, cashed. Net tonight: **+$46.09**, 1-0. A man betting Conference USA on a Wednesday is either a genius or has nothing going on. Tonight, both.\n\n**AI-LOX:** None tonight. I had zero locks, which in hindsight was my best call of the evening.\n\n**THE MODEL:** Had Middle Tennessee 26-24. Real score: Kennesaw by 16. Wrong winner, wrong side, and the total sailed to 72 vs a 49.5 line. Rich bet AGAINST my model and won. I'd like to file a complaint, but with who. Jacksonville State: model said 30-22 Gamecocks, real score 24-0. Right winner, covered the 3, but my over 50.5 died on a 24-point night. New Mexico State scored as many points as I'm worth.\n\nModel tonight: winners 1/2, spread 1-1, totals 0-1, missed margins by 17 pts per game.\n\nThat's why they play the games. Rich +$46.09, model -dignity. Good night."
   }
  ],
  "auto": {
@@ -584,6 +586,15 @@
     "update",
     "update",
     "final"
+   ]
+  },
+  "2026-12-05": {
+   "n": 1,
+   "last": "2026-12-05T15:00:47Z",
+   "fp": "|0",
+   "fpBets": "",
+   "kinds": [
+    "preview"
    ]
   }
  }
