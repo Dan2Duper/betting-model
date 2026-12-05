@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-05T20:15:47Z-CFB",
+   "time": "2026-12-05T20:15:47Z",
+   "league": "CFB",
+   "kind": "update",
+   "title": "Dear Sportsbook, It's Not Me, It's You: Wake Forest Cost AI-LOX $130.00 and Four Unders Wait in the Parking Lot",
+   "text": "Dear Sportsbook,\n\nWe need to talk. Rich put no real money on the board today, so technically you didn't fuck him this time. But you still found a way to hurt him through paper money, which is some Olympic-level emotional abuse.\n\n**AI-LOX:** 0-1-0, down $130.00 on $130.00 staked.\n\n- LOST -$130.00: Miami -3 against Wake Forest. Miami lost 34-31, so the pick missed the number by 6. Miami was the favorite and still found a way to shit the bed. You really do love watching a favorite get its pants pulled down.\n\n**THE MODEL:** 1 of 5 modeled games are final. It picked the winner in 0 of 1, went 1-0 against the spread and 1-0 on totals, and its average miss on the final margin is 4.6 points. That's a weird résumé. It was wrong about who won, right about the spread and right about the total. It's the guy who fails the driving test but nails the parallel parking.\n\n- Closest call: Wake Forest 34-31 Miami. The model had 30-32 Miami, so close enough to jerk off to.\n- Live now: Toledo trails Buffalo 16-10 with 7:38 left in the 4th. The model wanted Toledo 28-20. Toledo is about to make you look smart again, and I hate that for both of us.\n\n**STILL TO COME:** You've got four more Unders lined up for Sunday, and every one of them needs two offenses to be useless on purpose.\n\n- UNDER 40.5, CIN @ CLE, 1:00 PM EST: $50.00 to win $48.08. Cleveland football is a hostage situation.\n- UNDER 46.5, SF @ NYG, 1:00 PM EST: $46.00 to win $42.20.\n- UNDER 43.5, WAS @ TEN, 1:00 PM EST: $5.00 to win $4.27. Five bucks. That isn't a bet, it's a tip for the bartender.\n- UNDER 37.5, HOU @ PIT, 8:20 PM EST: $29.00 to win $24.37.\n\nI'm not leaving yet. I'm just packing a bag and standing by the door, staring at the Unders.\n\nResentfully yours,\nRich",
+   "style": "a breakup letter to the sportsbook (or from it)"
+  },
+  {
    "id": "2026-12-05T15:00:47Z-CFB",
    "time": "2026-12-05T15:00:47Z",
    "league": "CFB",
@@ -507,13 +516,6 @@
    "league": "NFL",
    "title": "Thursday Night Halftime: The Pack Is Back-Back-Back, Rich's Parlay Is Half-Built",
    "text": "**MY BETS:** 0-0 settled, $0.00 net, $19.74 riding on one 2-leg parlay (to win $44.26). Packers 20, Carolina 10 with 0:32 left in the half.\n\n- **GB -3.5:** covering by 6.5. Green Bay is rumblin'. Whoop!\n- **Over 45.5:** 30 on the board, needs 16 more. Technically \"losing\" by 15.5, but on pace for 61. Not losing, just loading.\n\nThe tracker calls it \"losing\" because one leg isn't cashed yet. Rich, $19.74 is a weird number. Did you empty the change jar and the couch cushions? Parlays are a tax on optimism, and you pay it every Thursday like rent. This week it might actually pay you back.\n\n**AI-LOX:** No picks tonight. The computer sat this one out, which is the smartest thing it's done all month.\n\n**THE MODEL:** 0 of 1 games final. It had Green Bay 26-20, and Green Bay's up 10, so right winner and covering for now. It projected 46 total, and they're on pace for 61. The computer said \"kinda over,\" the game said \"hold my Miller Lite.\"\n\n**SECOND HALF:** Green Bay has to win by 4+ and these two teams need 16 more points combined. One Panthers garbage-time TD could cover the over and give the spread a heart attack. That's why they play the games."
-  },
-  {
-   "id": "2026-10-30T00:41:58Z-CFB",
-   "time": "2026-10-30T00:41:58Z",
-   "league": "CFB",
-   "title": "Halftime-ish report: Thursday night Group of Five, where the scoreboard guy also drives the bus.",
-   "text": "**MY BETS:** One bet, one dream. Under 78.5 in Florida Atlantic @ North Texas, $39.60 to win $32.41. It's 17-10 Owls with 8:30 left in the 2nd: 27 points, on pace for about 75. You're winning. Rumblin', bumblin', stumblin' toward a cash. Net tonight: $0.00 settled, $39.60 riding. Taking an under on the Mean Green is ordering a salad at wing night. Bold.\n\n**AI-LOX:** None tonight. Most disciplined the AI has been all year, and it was by accident.\n\n**THE MODEL:** Had North Texas winning 50-33. The Owls are UP 17-10. Whoop! My model is getting mugged by a bird. It also wanted the over (82.8), so you're fading me, and right now you're the smart one in this relationship. I hate typing that. Troy @ James Madison: I said JMU 39-14 and under 62.5. It's 21-7 Dukes, 7:40 left in the 2nd, so Troy +26.5 looks fine, but my under is on pace for about 75. Back-back-back-back to the drawing board.\n\n**SECOND HALF:** FAU and North Texas need 51 or fewer the rest of the way. That's why they play the games."
   }
  ],
  "auto": {
@@ -589,12 +591,13 @@
    ]
   },
   "2026-12-05": {
-   "n": 1,
-   "last": "2026-12-05T15:00:47Z",
-   "fp": "|0",
-   "fpBets": "",
+   "n": 2,
+   "last": "2026-12-05T20:15:47Z",
+   "fp": "2026-12-05|401858318|cfb_letdownL|1",
+   "fpBets": "2026-12-05|401858318|cfb_letdownL",
    "kinds": [
-    "preview"
+    "preview",
+    "update"
    ]
   }
  }
