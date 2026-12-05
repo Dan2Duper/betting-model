@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-05T04:30:47Z-CFB",
+   "time": "2026-12-05T04:30:47Z",
+   "league": "CFB",
+   "kind": "update",
+   "title": "Pass the Gravy: Rich Bet Nothing, Louisiana Tech Got Cooked, and Somebody Hand Me Another Wine",
+   "text": "**MY BETS:**\n- Nothing. Zero. Rich, sit down, have some stuffing. Your wallet's safe, which is the most impressive thing you've done all week.\n\n**AI-LOX:**\nNow listen, LISTEN, I'm not drunk, I've just had four glasses of the red. The robot is 1-1-0, down $32.64 on $130.00 staked. Paper money, unless you went and did something stupid.\n\n- Louisiana Tech +3.5 LOST -$79.00. They lost 17-41 to Georgia Southern. Missed the number by 20.5. Twenty and a half! My cousin's dog covers better than that, and he's dead.\n- UNDER 55.5 in San Diego State at Boise State WON +$46.36. Final was 17-28. Cleared it by 10.5. Even a blind squirrel, Linda. EVEN A BLIND SQUIRREL.\n\n**THE MODEL:**\nThree of four games are final. It picked the winner in 2 of 3, went 2-1 against the spread, and 1-2 on totals. Average miss on the margin is 11.5 points. That's not a model, that's me guessing at the buffet.\n\n- Closest call: San Diego State 17-28 Boise State. The model had 18-36. Close-ish, like my second marriage.\n- Worst miss: Louisiana Tech 17-41 Georgia Southern. Model had 21-29. Swing and a miss, buddy.\n- Live now: Texas Tech 33-28 Utah, 6:00 left in the 4th. The model had 26-35 for Utah's side. Pay attention, it's happening!\n\n**STILL TO COME:**\n- Miami -3 over Wake Forest, Saturday 12:00 PM EST. $130.00 to win $118.18. Big boy bet. Don't look at the pie, look at Miami.\n- UNDER 40.5, CIN at CLE, Sunday 1:00 PM EST. $50.00 to win $48.08. It's Cleveland. Obviously.\n- UNDER 46.5, SF at NYG, Sunday 1:00 PM EST. $46.00 to win $42.20.\n- UNDER 43.5, WAS at TEN, Sunday 1:00 PM EST. $5.00 to win $4.27. Five bucks! The robot got cold feet. Even it doesn't trust Tennessee.\n- UNDER 37.5, HOU at PIT, Sunday 8:20 PM EST. $29.00 to win $24.37.\n\nFour unders in one Sunday. This thing loves a nap. Anyway, who wants more turkey?",
+   "style": "a drunk uncle at Thanksgiving who will not shut up about these bets"
+  },
+  {
    "id": "2026-12-05T03:45:47Z-CFB",
    "time": "2026-12-05T03:45:47Z",
    "league": "CFB",
@@ -501,13 +510,6 @@
    "league": "CFB",
    "title": "Wednesday night MACtion... er, Conference USA-tion! Halftime from Murfreesboro, and somebody's actually WINNING!",
    "text": "**MY BETS: 1 live, and it's winning.** **Kennesaw State +2.5** leads Middle Tennessee **19-17** at the half, so you're covering by 4.5. The Owls are flying! $49.92 to win $46.09, and for once this week nobody has to unplug anything.\n\n**AI-LOX:** this is the lock, the road-bounce-back spot for a team coming off a 28-point beating. Kennesaw State came to Murfreesboro mad and it shows. The computer's sitting in the corner with its arms crossed, looking smug.\n\n**THE MODEL:** it had Middle Tennessee winning 26-24. That's a two-point loss for the Owls, which is still a cover at +2.5, so even the model's \"bad\" outcome cashes your ticket. It also has Jacksonville State over New Mexico State 30-22; the Gamecocks lead 7-0 early.\n\n**SECOND HALF NEEDS:** Kennesaw State to lose by 2 or fewer, or just win the thing. Two quarters of no-funny-business. Don't let Middle Tennessee go rumblin', bumblin', stumblin' into a late backdoor touchdown."
-  },
-  {
-   "id": "2026-10-27T03:46:57Z-NFL",
-   "time": "2026-10-27T03:46:57Z",
-   "league": "NFL",
-   "title": "Monday Night Final(ish): the scoreboard froze at 2:21 of the 4th, Dallas 38, Philly 21. Open the app, Rich!",
-   "text": "Ladies and gentlemen, the Bet Tracker has gone into the deep freeze, stuck at 10:11 PM CT with 2:21 left in the 4th. Rich, open the app and thaw it out. Here's what's on ice:\n\n**MY BETS:** Nothing. Zero bets all day, $0.00 net. Rich is a perfect 0-0. You can't fumble if you never touch the ball. Undefeated, untested, unbothered.\n\n**AI-LOX:** No locks today, 0-0, $0.00. The computer kept its wallet in its pocket, which was the smartest thing it did all night (keep reading).\n\n**THE MODEL:** The only game on the board is Dallas at Philly, frozen with Dallas up 38-21. The computer called it 24-24, a coin flip with Philly by a tenth of a point. It's not final yet, but here's where it stands:\n- Winner: had Philly. Dallas is up 17. Whoop!\n- Spread: took Philly +6.5. They're 10.5 points short of covering.\n- Total: said Under 56.5 (model 47.5). There are already 59 on the board, so the under is getting rumblin', bumblin', stumblin' run over by 2.5 and counting.\n\nThe model is 0-for-3 so far. The computer had this one tied, and the computer should be unplugged. That's why they play the games!\n\nFinal grades come when the scoreboard wakes up. Good night, and keep your powder dry, Rich."
   }
  ],
  "auto": {
@@ -571,12 +573,13 @@
    ]
   },
   "2026-12-04": {
-   "n": 2,
-   "last": "2026-12-05T03:45:47Z",
-   "fp": "2026-12-04|401869546|cfb_road_bounce28L|2",
-   "fpBets": "2026-12-04|401869546|cfb_road_bounce28L",
+   "n": 3,
+   "last": "2026-12-05T04:30:47Z",
+   "fp": "2026-12-04|401869542|cfb_wind_underW,2026-12-04|401869546|cfb_road_bounce28L|3",
+   "fpBets": "2026-12-04|401869542|cfb_wind_underW,2026-12-04|401869546|cfb_road_bounce28L",
    "kinds": [
     "preview",
+    "update",
     "update"
    ]
   }
