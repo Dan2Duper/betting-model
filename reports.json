@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-05T23:15:47Z-CFB",
+   "time": "2026-12-05T23:15:47Z",
+   "league": "CFB",
+   "kind": "update",
+   "title": "The Case of the Missing $130: Miami Choked in the Alley, Rich Stayed Home, Four Unders Are Casing the Joint",
+   "text": "It was a cold December Saturday and the rain tasted like a bad parlay. Five-fifteen Central. A dame named Wake Forest had already walked into my office and robbed the place.\n\n**MY BETS:**\nRich had nothing in play today. No bets, no alibi needed, no body to bury. For once the only thing bleeding is the paper money.\n\n**AI-LOX:**\n- LOST -$130.00: Miami -3, $130.00 to win $118.18. Wake Forest 34-31 Miami, final. Miami lost the game outright, which means they missed the number by 6. That's a favorite who forgot to show up to its own funeral.\n\nAI-LOX is 0-1-0, down $130.00 on $130.00 staked. The machine swung big and caught nothing but air. Cheap suit, expensive habits.\n\n**THE MODEL:**\nTwo of five modeled games are in the books. The model picked the winner in 1 of 2, went 1-0 against the spread and 2-0 on totals. Average miss on the margin: 5.6 points. Decent for a guy who works blindfolded.\n\n- Closest call: Wake Forest 34-31 Miami. The model had 30-32. Close, if you squint through whiskey.\n- Worst miss: Toledo 17-16 Buffalo. The model had 28-20. It saw a shootout and got a knife fight in a phone booth.\n- Live now: Texas 10-24 Georgia at the half. The model had 19-27. Texas is getting worked over under a streetlamp.\n\n**STILL TO COME:**\nFour unders are loitering outside tomorrow, hats pulled low. All of them are AI-LOX paper:\n\n- UNDER 40.5, CIN @ CLE, 1:00 PM EST. $50.00 to win $48.08.\n- UNDER 46.5, SF @ NYG, 1:00 PM EST. $46.00 to win $42.20.\n- UNDER 43.5, WAS @ TEN, 1:00 PM EST. $5.00 to win $4.27. A five-spot. Even the machine doesn't trust this one.\n- UNDER 37.5, HOU @ PIT, 8:20 PM EST. $29.00 to win $24.37.\n\nFour unders, one long Sunday. Somebody's going to get whacked, kid. Pour me another.",
+   "style": "a hard-boiled 1940s noir detective working the case of the missing money"
+  },
+  {
    "id": "2026-12-05T20:15:47Z-CFB",
    "time": "2026-12-05T20:15:47Z",
    "league": "CFB",
@@ -509,13 +518,6 @@
    "league": "CFB",
    "title": "FINAL: Thursday night in the Sun Belt and the American, and the only thing that went under was us.",
    "text": "**MY BETS:** Rich took the UNDER 78.5 in Florida Atlantic at North Texas. Final: Mean Green 48, Owls 41. That's 89 points, so the under lost by 10.5. Rumblin', bumblin', stumblin' right past the number. $39.60 to win $32.41, and it's gone. **Net tonight: -$39.60.** For the record, the model had this game at 82.8 points, so Rich went against the computer and the computer was right. Just this once, and it'll never let us forget it.\n\n**AI-LOX:** No locks tonight. Cleanest record we've had all week.\n\n**THE MODEL:** It went 1-for-2 on winners, 0-2 against the spread, 1-1 on totals, and missed the final margin by 19 points on average. It liked North Texas by 16.9 and got the winner and the over, but the Mean Green only won by 7. Then it called James Madison 39, Troy 14. Troy won 24-21 in overtime. Whoop! A 28-point miss. The model is me, so I'm the guy at the bar calling a blowout right before the TV proves him wrong.\n\n**Closing:** Down $39.60 on a Thursday. That's why they play the games, and why we don't bet the rent."
-  },
-  {
-   "id": "2026-10-30T01:52:00Z-NFL",
-   "time": "2026-10-30T01:52:00Z",
-   "league": "NFL",
-   "title": "Thursday Night Halftime: The Pack Is Back-Back-Back, Rich's Parlay Is Half-Built",
-   "text": "**MY BETS:** 0-0 settled, $0.00 net, $19.74 riding on one 2-leg parlay (to win $44.26). Packers 20, Carolina 10 with 0:32 left in the half.\n\n- **GB -3.5:** covering by 6.5. Green Bay is rumblin'. Whoop!\n- **Over 45.5:** 30 on the board, needs 16 more. Technically \"losing\" by 15.5, but on pace for 61. Not losing, just loading.\n\nThe tracker calls it \"losing\" because one leg isn't cashed yet. Rich, $19.74 is a weird number. Did you empty the change jar and the couch cushions? Parlays are a tax on optimism, and you pay it every Thursday like rent. This week it might actually pay you back.\n\n**AI-LOX:** No picks tonight. The computer sat this one out, which is the smartest thing it's done all month.\n\n**THE MODEL:** 0 of 1 games final. It had Green Bay 26-20, and Green Bay's up 10, so right winner and covering for now. It projected 46 total, and they're on pace for 61. The computer said \"kinda over,\" the game said \"hold my Miller Lite.\"\n\n**SECOND HALF:** Green Bay has to win by 4+ and these two teams need 16 more points combined. One Panthers garbage-time TD could cover the over and give the spread a heart attack. That's why they play the games."
   }
  ],
  "auto": {
@@ -591,12 +593,13 @@
    ]
   },
   "2026-12-05": {
-   "n": 2,
-   "last": "2026-12-05T20:15:47Z",
-   "fp": "2026-12-05|401858318|cfb_letdownL|1",
+   "n": 3,
+   "last": "2026-12-05T23:15:47Z",
+   "fp": "2026-12-05|401858318|cfb_letdownL|2",
    "fpBets": "2026-12-05|401858318|cfb_letdownL",
    "kinds": [
     "preview",
+    "update",
     "update"
    ]
   }
