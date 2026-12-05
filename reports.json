@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-05T05:15:47Z-CFB",
+   "time": "2026-12-05T05:15:47Z",
+   "league": "CFB",
+   "kind": "final",
+   "title": "Madame AI-LOX's Horoscopes: Louisiana Tech Ate Shit, the Under Saved Face, Rich Stayed Sober",
+   "text": "Rich bet nothing today, so the stars have nothing to rob you of. Your wallet is in retrograde and you're better off for it. Here's the final reading.\n\n**AI-LOX:**\n- **Aries (Louisiana Tech +3.5), LOST -$79.00.** Mars said you'd keep it close. Mars lied. Louisiana Tech lost 17-41 to Georgia Southern and missed the number by 20.5. Your lucky color is the red of that ledger. Don't take advice from a planet.\n- **Taurus (SDSU/Boise UNDER 55.5), WON +$46.36.** A rare good omen. San Diego State 17-28 Boise State, which cleared the total by 10.5. Both offenses showed up like hungover interns, and that's why you got paid. Enjoy it.\n\nNet for the day: 1-1-0, down $32.64 on $130.00 staked. Venus says that's what happens when you stake $79.00 on a team that plays like a cursed haunted house.\n\n**THE MODEL:**\nThe model went 3 for 4 on winners and 2-2 against the spread. On totals it went 1-3, which the cosmos calls \"dogshit.\" Average miss on the margin was 10.6 points.\n\n- **Gemini (Boise):** Closest call. The model had 18-36, and it finished 17-28. Almost clairvoyant, if you squint and drink.\n- **Scorpio (Louisiana Tech):** Worst miss. The model had 21-29, and the game ended 17-41. The model saw a game and got a massacre.\n\n**STILL TO COME:**\n- **Leo (Miami -3 vs Wake Forest, 12/5, noon EST):** $130.00 to win $118.18. Big stake, big ego, big chance you're screaming at a Hurricane by 12:30.\n- **Virgo (CIN/CLE UNDER 40.5, 12/6, 1:00 PM EST):** $50.00 to win $48.08. Two offenses that can't find the end zone with a map and a Sherpa.\n- **Libra (SF/NYG UNDER 46.5, 12/6, 1:00 PM EST):** $46.00 to win $42.20. Balance is key. So is the Giants not scoring.\n- **Sagittarius (WAS/TEN UNDER 43.5, 12/6, 1:00 PM EST):** $5.00 to win $4.27. A coin-flip stake for a coin-flip mood. Even the stars won't care.\n- **Capricorn (HOU/PIT UNDER 37.5, 12/6, 8:20 PM EST):** $29.00 to win $24.37. Sunday night mud, grunting, and punts. Fate is bored already.",
+   "style": "a horoscope for every bet"
+  },
+  {
    "id": "2026-12-05T04:30:47Z-CFB",
    "time": "2026-12-05T04:30:47Z",
    "league": "CFB",
@@ -503,13 +512,6 @@
    "league": "CFB",
    "title": "FINAL: Rich goes 1-0 on a Wednesday night in Murfreesboro, and the model goes to the bar alone.",
    "text": "**MY BETS:** Kennesaw State +2.5 at Middle Tennessee. The Owls went rumblin', bumblin', stumblin' all over the Blue Raiders, 44-28. Covered by 18.5. Whoop! $49.92 to win $46.09, cashed. Net tonight: **+$46.09**, 1-0. A man betting Conference USA on a Wednesday is either a genius or has nothing going on. Tonight, both.\n\n**AI-LOX:** None tonight. I had zero locks, which in hindsight was my best call of the evening.\n\n**THE MODEL:** Had Middle Tennessee 26-24. Real score: Kennesaw by 16. Wrong winner, wrong side, and the total sailed to 72 vs a 49.5 line. Rich bet AGAINST my model and won. I'd like to file a complaint, but with who. Jacksonville State: model said 30-22 Gamecocks, real score 24-0. Right winner, covered the 3, but my over 50.5 died on a 24-point night. New Mexico State scored as many points as I'm worth.\n\nModel tonight: winners 1/2, spread 1-1, totals 0-1, missed margins by 17 pts per game.\n\nThat's why they play the games. Rich +$46.09, model -dignity. Good night."
-  },
-  {
-   "id": "2026-10-29T00:41:54Z-CFB",
-   "time": "2026-10-29T00:41:54Z",
-   "league": "CFB",
-   "title": "Wednesday night MACtion... er, Conference USA-tion! Halftime from Murfreesboro, and somebody's actually WINNING!",
-   "text": "**MY BETS: 1 live, and it's winning.** **Kennesaw State +2.5** leads Middle Tennessee **19-17** at the half, so you're covering by 4.5. The Owls are flying! $49.92 to win $46.09, and for once this week nobody has to unplug anything.\n\n**AI-LOX:** this is the lock, the road-bounce-back spot for a team coming off a 28-point beating. Kennesaw State came to Murfreesboro mad and it shows. The computer's sitting in the corner with its arms crossed, looking smug.\n\n**THE MODEL:** it had Middle Tennessee winning 26-24. That's a two-point loss for the Owls, which is still a cover at +2.5, so even the model's \"bad\" outcome cashes your ticket. It also has Jacksonville State over New Mexico State 30-22; the Gamecocks lead 7-0 early.\n\n**SECOND HALF NEEDS:** Kennesaw State to lose by 2 or fewer, or just win the thing. Two quarters of no-funny-business. Don't let Middle Tennessee go rumblin', bumblin', stumblin' into a late backdoor touchdown."
   }
  ],
  "auto": {
@@ -573,14 +575,15 @@
    ]
   },
   "2026-12-04": {
-   "n": 3,
-   "last": "2026-12-05T04:30:47Z",
-   "fp": "2026-12-04|401869542|cfb_wind_underW,2026-12-04|401869546|cfb_road_bounce28L|3",
+   "n": 4,
+   "last": "2026-12-05T05:15:47Z",
+   "fp": "2026-12-04|401869542|cfb_wind_underW,2026-12-04|401869546|cfb_road_bounce28L|4",
    "fpBets": "2026-12-04|401869542|cfb_wind_underW,2026-12-04|401869546|cfb_road_bounce28L",
    "kinds": [
     "preview",
     "update",
-    "update"
+    "update",
+    "final"
    ]
   }
  }
