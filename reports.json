@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-05T03:45:47Z-CFB",
+   "time": "2026-12-05T03:45:47Z",
+   "league": "CFB",
+   "kind": "update",
+   "title": "HEAR YE: Rich Bet Nothing, Louisiana Tech Died in a Ditch, and the Under Lives",
+   "text": "HEAR YE, HEAR YE! Gather round, ye wretched peasants of the sportsbook! Rich hath wagered NOTHING this day, and his purse is safe, fat, and cowardly. Ring the bell.\n\n**AI-LOX:** Settled 0-1-0, down $79.00 on $130.00 staked. One wager still lives.\n\n- **[LOST -$79.00]** Louisiana Tech +3.5 at Georgia Southern. Final: 17-41. The Bulldogs missed the number by 20.5 points, which is not a loss, it is a public beheading. $79.00 to win $66.95, and we got the plague instead.\n- **[WINNING]** UNDER 55.5 in San Diego State at Boise State. It standeth 10-21 with 10:03 left in the 4th. The pace is 37 against a line of 55.5, beating it by 24.5. Both offenses are apparently sleeping in the hayloft. $51.00 to win $46.36.\n\n**THE MODEL:** Two of four modeled games are final. It picked the winner in 1 of 2, went 2-0 against the spread, and 0-2 on totals. The average miss on final margin was 14.0 points, a fine distance for a catapult, a shameful one for a model.\n\n- Closest call: Jacksonville State 20-17 Liberty. The model said 21-30. Aye, close, if you squint and are drunk.\n- Worst miss: Louisiana Tech 17-41 Georgia Southern. The model said 21-29. It was warned of the dragon and chose to pet it.\n- Live: Texas Tech 26-14 Utah, 5:29 in the 3rd (model 26-35). San Diego State 10-21 Boise State, 10:03 in the 4th (model 18-36).\n\n**STILL TO COME:** Hark, the scrolls of future ruin!\n\n- Miami -3 vs Wake Forest, Dec. 5, 12:00 PM EST. $130.00 to win $118.18.\n- UNDER 40.5, CIN at CLE, Dec. 6, 1:00 PM EST. $50.00 to win $48.08.\n- UNDER 46.5, SF at NYG, Dec. 6, 1:00 PM EST. $46.00 to win $42.20.\n- UNDER 43.5, WAS at TEN, Dec. 6, 1:00 PM EST. $5.00 to win $4.27. A stake so small even the beggar scoffed.\n- UNDER 37.5, HOU at PIT, Dec. 6, 8:20 PM EST. $29.00 to win $24.37.\n\nFour Unders! The model hath prophesied a Sunday of punts and misery. So it is written. Now begone, and bring ale.",
+   "style": "a medieval town crier with terrible news"
+  },
+  {
    "id": "2026-12-04T15:00:47Z-CFB",
    "time": "2026-12-04T15:00:47Z",
    "league": "CFB",
@@ -499,13 +508,6 @@
    "league": "NFL",
    "title": "Monday Night Final(ish): the scoreboard froze at 2:21 of the 4th, Dallas 38, Philly 21. Open the app, Rich!",
    "text": "Ladies and gentlemen, the Bet Tracker has gone into the deep freeze, stuck at 10:11 PM CT with 2:21 left in the 4th. Rich, open the app and thaw it out. Here's what's on ice:\n\n**MY BETS:** Nothing. Zero bets all day, $0.00 net. Rich is a perfect 0-0. You can't fumble if you never touch the ball. Undefeated, untested, unbothered.\n\n**AI-LOX:** No locks today, 0-0, $0.00. The computer kept its wallet in its pocket, which was the smartest thing it did all night (keep reading).\n\n**THE MODEL:** The only game on the board is Dallas at Philly, frozen with Dallas up 38-21. The computer called it 24-24, a coin flip with Philly by a tenth of a point. It's not final yet, but here's where it stands:\n- Winner: had Philly. Dallas is up 17. Whoop!\n- Spread: took Philly +6.5. They're 10.5 points short of covering.\n- Total: said Under 56.5 (model 47.5). There are already 59 on the board, so the under is getting rumblin', bumblin', stumblin' run over by 2.5 and counting.\n\nThe model is 0-for-3 so far. The computer had this one tied, and the computer should be unplugged. That's why they play the games!\n\nFinal grades come when the scoreboard wakes up. Good night, and keep your powder dry, Rich."
-  },
-  {
-   "id": "2026-10-27T01:52:22Z-NFL",
-   "time": "2026-10-27T01:52:22Z",
-   "league": "NFL",
-   "title": "Monday Night Halftime: The Cowboys Are Rumblin', the Eagles Are Stumblin', and the Computer Is Sweatin'!",
-   "text": "The scoreboard has thawed (data as of 8:51 PM CT). Halftime in Philly: Dallas 20, Philadelphia 14.\n\n**MY BETS:** 0-0, $0.00 on $0.00 staked. Nothing in the tracker tonight. Rich is sitting this one out with zero chips on the table, which might be the sharpest move anybody makes all night. Whoop!\n\n**AI-LOX:** None tonight. The computer passed too, so neither of you has any money in the fire.\n\n**THE MODEL:** One game, and it's live. The computer called a coin flip: Philly 24, Dallas 24 (Eagles by a tenth of a point; likeliest score 27-24 Philly).\n- Winner: Philly's down 6, so the pick is losing. The Dallas \"Cow-Tipping\" Cowboys are rumblin', bumblin', stumblin' all over the computer's Eagles.\n- Spread: Philly +6.5 is hanging on by a hair, covering by 0.5.\n- Total: the model said under 56.5 (it had 47.5). It's 34 at the half, on pace for 68. The under isn't dead yet, but it's in the ICU. The computer had this one as a defensive snoozer. Somebody check its batteries.\nNo finals yet, so there's no closest call or worst miss.\n\n**SECOND HALF:** Nothing riding for Rich. The computer needs Philly to keep it within 6, and both defenses to remember they're on the field. That's why they play the games!"
   }
  ],
  "auto": {
@@ -569,12 +571,13 @@
    ]
   },
   "2026-12-04": {
-   "n": 1,
-   "last": "2026-12-04T15:00:47Z",
-   "fp": "|0",
-   "fpBets": "",
+   "n": 2,
+   "last": "2026-12-05T03:45:47Z",
+   "fp": "2026-12-04|401869546|cfb_road_bounce28L|2",
+   "fpBets": "2026-12-04|401869546|cfb_road_bounce28L",
    "kinds": [
-    "preview"
+    "preview",
+    "update"
    ]
   }
  }
