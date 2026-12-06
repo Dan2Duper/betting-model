@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-06T21:00:47Z-NFL",
+   "time": "2026-12-06T21:00:47Z",
+   "league": "NFL",
+   "kind": "update",
+   "title": "Court Is in Session: AI-LOX Pleads Guilty to Under-Brained Larceny, Rich Watches From the Gallery With No Money Down",
+   "text": "**ALL RISE.** The Honorable Judge Sunday presiding. Rich has no real money on today's docket, so he's in the gallery eating the evidence. Smartest thing he's done all week.\n\n**AI-LOX:**\n- **WAS + TEN UNDER 43.5, $5.00 to win $4.27: GUILTY.** Final was Washington 20-27 Tennessee, which blew through the number by 3.5. Net damage: -$5.00. Five bucks. The model got convicted of petty theft.\n- **CIN + CLE UNDER 40.5, $50.00 to win $48.08: ACQUITTED, PENDING.** Cincinnati 10-24 Cleveland, 5:59 left in the 4th. Pace is 38 against 40.5, so it's winning by 6.5. Bengals offense, please keep being a crime scene.\n- **SF + NYG UNDER 46.5, $46.00 to win $42.20: THE STAR WITNESS IS LYING.** San Francisco 33-23 New York with 2:29 left. Pace is 58, and the ticket is short by 9.5. This one is getting hanged by the jury.\n\n**THE MODEL:**\nTwo of 12 games are final. It picked 1 winner, went 0-2 against the spread, and went 1-1 on totals. Average miss on the margin: 7.3 points.\n- Best: Los Angeles 12-20 Tampa Bay. The model had 19-24, so it was close for a model that sucks.\n- Worst: Washington 20-27 Tennessee, with the model on 26-21. It had the wrong winner.\n- Still on the stand: SF 33-23 NYG (model 31-22), CIN 10-24 CLE (26-16), DET 20-9 ATL (24-23), GB 30-20 NO (25-17), JAX 9-20 CHI (25-24). That last one is perjury.\n\n**STILL TO COME:**\n- HOU @ PIT UNDER 37.5, $29.00 to win $24.37, 8:20 PM EST. It's the final witness, and it's a Texans-Steelers slog.\n\n**SENTENCING:** The court finds AI-LOX guilty of being mediocre. It's down $5.00 today, with $130.00 staked and a Niners-Giants total still running. Rich is sentenced to keep his wallet shut and his mouth open. Court adjourned.",
+   "style": "a courtroom drama ending with a sentencing"
+  },
+  {
    "id": "2026-12-06T15:00:47Z-NFL",
    "time": "2026-12-06T15:00:47Z",
    "league": "NFL",
@@ -517,13 +526,6 @@
    "league": "CFB",
    "title": "Halloween college Saturday check-in: the scoreboard's frozen at 5:37 PM CT. Open the app, Rich, the ghosts can't refresh it for you.",
    "text": "**MY BETS:** 0-0 settled, net $0.00 on $69.29 staked. Nothing's cashed, nothing's burned. Peak you.\n\n- Arizona State +16.5 ($9.69): Sun Devils down 20-17 at BYU, 11:51 4th. Covering by 13.5. You bet against the model here and you're winning. Don't get used to it.\n- Oregon -3.5 ($19.98): Ducks up 34-26 on Northwestern, 5:14 4th, covering by 4.5. Rumblin', bumblin', quackin'.\n- Florida +11.5 ($9.88): Gators down 24-8 to Georgia, 6:42 4th, short by 4.5. The model had Georgia by 14. You said \"nah.\" Georgia said \"whoop!\"\n- Still to come: FSU -5.5, USC +6.5, and a 5-leg parlay, $9.98 to win $258.02. All five legs have to hit. That's not a bet, that's a prayer with a receipt.\n\n**AI-LOX:** 0-0, all four still waiting on kickoff: UNLV -22.5 ($48), Mississippi State +20.5 ($30), Missouri -10 ($25), USC +6.5 ($27). $130 riding at suggested stakes. You're only on USC, plus Missouri at -10.5 inside your parlay.\n\n**THE MODEL:** 17 of 47 final. Winners 14-3, vs the spread 8-8, totals 8-9, average miss 10.6 points. Closest call: Illinois 20-17 at Maryland (model 28-26). Worst miss: Duke 47, Boston College 2. The computer said 30-19. Boston College scored a safety and called it a day. The computer should be unplugged.\n\n**ON DECK:** Clemson at FSU (7 ET) and Ohio State at USC (7:30 ET) kick off your parlay. Then Missouri at Arkansas, with LSU and Kentucky still to come. Back-back-back-back to the couch."
-  },
-  {
-   "id": "2026-10-31T20:59:09Z-CFB",
-   "time": "2026-10-31T20:59:09Z",
-   "league": "CFB",
-   "title": "Halloween Saturday check-in: the scoreboard's frozen at 3:33 PM CT. Open the app, Rich, or I'm reporting on ghosts.",
-   "text": "**MY BETS:** None. Zero. Rich went 0-0, net $0.00. Best day of his betting life, and he did it by not showing up. Undefeated, like a guy who never tried out for the team.\n\n**AI-LOX:** 0-0, $130 riding at suggested stakes, all 5 not started yet. Rich is on none of them, which is either wisdom or cowardice. The board: Georgia Southern -6 ($21), Mississippi State +20.5 ($26), USC +6.5 ($18), Missouri -10 ($26), and UNLV -22.5 ($39), the big one. Laying 22 and a half with a computer's money. What could go wrong.\n\n**THE MODEL:** Winners 10 of 11 final. Whoop! Then it went 5-6 against the spread and 6-5 on totals, so basically a coin with a power cord. Avg miss: 11.3 points. Closest call: Illinois 20-17 at Maryland (model 28-26), right side, close margin. Worst miss: Boston College 2, Duke 47. The model had it 30-19. BC scored a safety and went home. The computer should be unplugged.\n\nLive embarrassment watch: the model had Louisville 42-17 and Stanford leads 16-14. It had K-State by 6 and they trail Colorado 21-14 in the 4th. Oregon down 13-6 to Northwestern. That's why they play the games.\n\n**STILL TO COME:** Ohio State at USC, Missouri at Arkansas, Mississippi State at Texas. AI-LOX has USC, Mizzou and the Bulldogs. Rich has nothing riding but opinions."
   }
  ],
  "auto": {
@@ -601,12 +603,13 @@
    ]
   },
   "2026-12-06": {
-   "n": 1,
-   "last": "2026-12-06T15:00:47Z",
-   "fp": "|0",
-   "fpBets": "",
+   "n": 2,
+   "last": "2026-12-06T21:00:47Z",
+   "fp": "2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL|2",
+   "fpBets": "2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL",
    "kinds": [
-    "preview"
+    "preview",
+    "update"
    ]
   }
  }
