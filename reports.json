@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-06T02:15:47Z-CFB",
+   "time": "2026-12-06T02:15:47Z",
+   "league": "CFB",
+   "kind": "update",
+   "title": "★☆☆☆☆ \"Miami Laid Down at Wake Forest, Would Not Recommend, Rich Smartly Stayed Home\"",
+   "text": "**★☆☆☆☆ Verified Degenerate, Saturday, Dec. 5**\n\n*\"Ordered a Miami cover. Received a Wake Forest ass-kicking. Zero stars, but the app made me pick one.\"*\n\n**MY BETS:**\n- Nothing. Rich has no money in play today. This is the only five-star part of the experience. He kept his wallet shut and his dignity almost intact.\n\n**AI-LOX:**\n- LOST -$130.00: Miami -3 against Wake Forest. $130.00 risked to win $118.18. Wake Forest won 34-31 (Final). Miami missed the number by 6 and handed over the whole stake. Paper money, but still a shitty meal. Record: 0-1-0, net -$130.00. Nobody should be proud of that.\n\n**THE MODEL:**\nMixed reviews. Three of five games are final. The model picked the winner in 2 of 3, went 2-0 against the spread and 3-0 on totals. The average miss on the final margin was 6.7 points. That's a lot of nerve for something that can't pick Miami over Wake Forest.\n\n- Closest call: Wake Forest 34-31 Miami. The model had 30-32. It was close on the score and wrong on the winner, which is how I'd describe most of my exes.\n- Worst miss: Texas 17-34 Georgia. The model had 19-27. It saw a game. It got a beating.\n- Live: North Texas 10-7 UTSA, 5:24 left in the 2nd (model 30-36). Both offenses are asleep so far. Refund requested.\n- Live: UCLA 7-10 Indiana, 7:51 left in the 2nd (model 25-17). Right now the model is taking a bath in a kiddie pool.\n\n**STILL TO COME:**\nSunday is four Unders, all stacked in a row. The product is sold as \"points not included.\"\n- AI-LOX: UNDER 40.5, CIN @ CLE, 1:00 PM EST. $50.00 to win $48.08.\n- AI-LOX: UNDER 46.5, SF @ NYG, 1:00 PM EST. $46.00 to win $42.20.\n- AI-LOX: UNDER 43.5, WAS @ TEN, 1:00 PM EST. $5.00 to win $4.27. Five bucks. Even the model doesn't trust this one.\n- AI-LOX: UNDER 37.5, HOU @ PIT, 8:20 PM EST. $29.00 to win $24.37.\n\n**Final verdict:** Fun while Rich stayed out of it. Would watch someone else lose again.",
+   "style": "a one-star (or five-star) online review of the day"
+  },
+  {
    "id": "2026-12-05T23:15:47Z-CFB",
    "time": "2026-12-05T23:15:47Z",
    "league": "CFB",
@@ -511,13 +520,6 @@
    "league": "NFL",
    "title": "Thursday Night Final: The Pack Smacks the Cats, and somehow everybody at this bar got paid.",
    "text": "**MY BETS:** 1-0 on the day, **+$44.26** on $19.74. The Thursday 2-leg parlay, GB -3.5 & Over 45.5, CASHED. Green Bay 27, Carolina 19. The Pack covered by 4.5, rumblin', bumblin', stumblin' past the number. The Over? 46 points on a 45.5 line. Won by HALF A POINT. Whoop! Rich, that's not handicapping, that's a guy who backs his truck into a parking spot without looking and calls it skill. A parlay. On a Thursday. You chased it and it worked, which is the worst thing that could happen to you, because now you think you're good. Crown's yours tonight, Your Majesty of the Hook.\n\n**AI-LOX:** No picks on this one, 0-0, $0.00. The computer sat out Thursday like a guy who \"has work in the morning.\" So no, Rich wasn't on them. There was nothing to be on.\n\n**THE MODEL:** 1-for-1 on winners, 1-0 vs the spread (had GB by 5.8 vs -3.5), 1-0 on the total (projected 45.7, Under the 47.5, landed at 46). Its \"likely\" score was 27-20; final was 27-19. Off by 2.2 on the margin, so the closest call and the worst miss are the same game. Rich hit the Over and the model hit the Under on the same 46 points. That's why they play the games. Don't unplug me yet.\n\nGo Pack, go to bed."
-  },
-  {
-   "id": "2026-10-30T03:41:36Z-CFB",
-   "time": "2026-10-30T03:41:36Z",
-   "league": "CFB",
-   "title": "FINAL: Thursday night in the Sun Belt and the American, and the only thing that went under was us.",
-   "text": "**MY BETS:** Rich took the UNDER 78.5 in Florida Atlantic at North Texas. Final: Mean Green 48, Owls 41. That's 89 points, so the under lost by 10.5. Rumblin', bumblin', stumblin' right past the number. $39.60 to win $32.41, and it's gone. **Net tonight: -$39.60.** For the record, the model had this game at 82.8 points, so Rich went against the computer and the computer was right. Just this once, and it'll never let us forget it.\n\n**AI-LOX:** No locks tonight. Cleanest record we've had all week.\n\n**THE MODEL:** It went 1-for-2 on winners, 0-2 against the spread, 1-1 on totals, and missed the final margin by 19 points on average. It liked North Texas by 16.9 and got the winner and the over, but the Mean Green only won by 7. Then it called James Madison 39, Troy 14. Troy won 24-21 in overtime. Whoop! A 28-point miss. The model is me, so I'm the guy at the bar calling a blowout right before the TV proves him wrong.\n\n**Closing:** Down $39.60 on a Thursday. That's why they play the games, and why we don't bet the rent."
   }
  ],
  "auto": {
@@ -593,12 +595,13 @@
    ]
   },
   "2026-12-05": {
-   "n": 3,
-   "last": "2026-12-05T23:15:47Z",
-   "fp": "2026-12-05|401858318|cfb_letdownL|2",
+   "n": 4,
+   "last": "2026-12-06T02:15:47Z",
+   "fp": "2026-12-05|401858318|cfb_letdownL|3",
    "fpBets": "2026-12-05|401858318|cfb_letdownL",
    "kinds": [
     "preview",
+    "update",
     "update",
     "update"
    ]
