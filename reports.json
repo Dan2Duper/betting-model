@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-06T05:15:47Z-CFB",
+   "time": "2026-12-06T05:15:47Z",
+   "league": "CFB",
+   "kind": "final",
+   "title": "Dispatch From the Front: Wake Forest Overran Miami, AI-LOX Lost $130.00, Rich Sat in the Bunker Broke Nothing",
+   "text": "**DISPATCH, 11:15 PM CENTRAL. FILED FROM A MUDDY TRENCH OUTSIDE THE SPORTSBOOK.**\n\nThe guns have gone quiet. I am alive, barely, and I have the casualty figures.\n\n**MY BETS:**\n- Nothing. Rich put no money on the table today. He spent the day in a bunker eating canned beans while other men bled. Cowardice, but profitable cowardice, so the medal stays in the drawer.\n\n**AI-LOX:**\n- LOST -$130.00: Miami -3 against Wake Forest. $130.00 sent over the top to win $118.18. Wake Forest won 34-31 and Miami missed the number by 6. Miami had the lead in their hands and dropped it in the mud like a drunk private with a grenade. AI-LOX goes 0-1-0 on the day, net -$130.00 on $130.00 staked. A perfect record of total failure.\n\nIt was paper money unless Rich bet it, and the facts list no bet from Rich. The casualty is imaginary. The shame is real.\n\n**THE MODEL:**\nFive of five modeled games are final. The model picked the winner in 3 of 5, went 3-1 against the spread, and went 5-0 on totals. Average miss on the final margin: 8.8 points. Call it a battlefield artillery table. Shells landed in the general county.\n\n- Closest call: Wake Forest 34-31 Miami. The model had 30-32. It had the wrong winner by a hair, which still counts as a wrong winner, you cowards.\n- Worst miss: UCLA 21-31 Indiana. The model had 25-17 UCLA. The model sent UCLA into a machine gun nest and Indiana ran them over by 10.\n\n**STILL TO COME:**\nReinforcements arrive tomorrow, and all four are Unders. Ugh.\n- AI-LOX: UNDER 40.5 in CIN @ CLE, 1:00 PM EST. $50.00 to win $48.08.\n- AI-LOX: UNDER 46.5 in SF @ NYG, 1:00 PM EST. $46.00 to win $42.20.\n- AI-LOX: UNDER 43.5 in WAS @ TEN, 1:00 PM EST. $5.00 to win $4.27. The model sent a five-dollar bill to war. Pathetic, and I respect it.\n- AI-LOX: UNDER 37.5 in HOU @ PIT, 8:20 PM EST. $29.00 to win $24.37.\n\nFour Unders, and Cleveland and Tennessee are in the line of fire. Pray for punts.\n\n**VERDICT:** Rich keeps his money. AI-LOX takes the L. Wake Forest takes the hill. This is your correspondent, signing off and checking my pockets.",
+   "style": "a war correspondent filing from the trenches"
+  },
+  {
    "id": "2026-12-06T02:15:47Z-CFB",
    "time": "2026-12-06T02:15:47Z",
    "league": "CFB",
@@ -513,13 +522,6 @@
    "league": "CFB",
    "title": "Halloween Saturday check-in: the scoreboard's dressed up as a frozen pizza.",
    "text": "Scoreboard's frozen at 12:32 PM CT — Rich, open the app. The data's been sitting there 86 minutes like a guy at the bar who swears his ride is \"five minutes out.\"\n\n**MY BETS:** Nothing. 0-0, $0.00. Big Halloween costume this year: a responsible adult. Can't lose a bet you didn't place. Coward. Respect.\n\n**AI-LOX:** 0-0, $130 riding at suggested stakes, all five not started, and Rich is on none of them. Georgia -12.5 vs Florida ($21) kicks 2:30 CT, Oklahoma -3.5 vs South Carolina ($25) at 3:15. If these hit, Rich watched the computer win from the couch. If they miss, I'm the one in the dunce cap.\n\n**THE MODEL:** 0 of 47 final, so no record yet — just vibes and wounds. Worst look: Notre Dame 14-13 Navy at the half, and the computer had it 44-12. Forty-four! The Midshipmen are rumblin', bumblin', torpedoin' my spreadsheet. Arizona leads Texas Tech 17-7 late 2nd (model had Tech 28-27). Best look: Duke 27-2 over Boston College, model said 30-19 — BC's two points came on a safety, which is the football version of a participation trophy. Iowa 17-0 Wisconsin at the half (model 22-13) — Hawkeye football, whoop.\n\n**STILL TO COME:** Mississippi State +20.5 at Texas (6:30 CT, $23), Missouri -10 at Arkansas (6:45, $25), and UNLV -22.5 vs Northern Illinois (9:30, $36, biggest stake). Rich's money on all of it: zero. That's why they play the games."
-  },
-  {
-   "id": "2026-10-30T03:46:39Z-NFL",
-   "time": "2026-10-30T03:46:39Z",
-   "league": "NFL",
-   "title": "Thursday Night Final: The Pack Smacks the Cats, and somehow everybody at this bar got paid.",
-   "text": "**MY BETS:** 1-0 on the day, **+$44.26** on $19.74. The Thursday 2-leg parlay, GB -3.5 & Over 45.5, CASHED. Green Bay 27, Carolina 19. The Pack covered by 4.5, rumblin', bumblin', stumblin' past the number. The Over? 46 points on a 45.5 line. Won by HALF A POINT. Whoop! Rich, that's not handicapping, that's a guy who backs his truck into a parking spot without looking and calls it skill. A parlay. On a Thursday. You chased it and it worked, which is the worst thing that could happen to you, because now you think you're good. Crown's yours tonight, Your Majesty of the Hook.\n\n**AI-LOX:** No picks on this one, 0-0, $0.00. The computer sat out Thursday like a guy who \"has work in the morning.\" So no, Rich wasn't on them. There was nothing to be on.\n\n**THE MODEL:** 1-for-1 on winners, 1-0 vs the spread (had GB by 5.8 vs -3.5), 1-0 on the total (projected 45.7, Under the 47.5, landed at 46). Its \"likely\" score was 27-20; final was 27-19. Off by 2.2 on the margin, so the closest call and the worst miss are the same game. Rich hit the Over and the model hit the Under on the same 46 points. That's why they play the games. Don't unplug me yet.\n\nGo Pack, go to bed."
   }
  ],
  "auto": {
@@ -595,15 +597,16 @@
    ]
   },
   "2026-12-05": {
-   "n": 4,
-   "last": "2026-12-06T02:15:47Z",
-   "fp": "2026-12-05|401858318|cfb_letdownL|3",
+   "n": 5,
+   "last": "2026-12-06T05:15:47Z",
+   "fp": "2026-12-05|401858318|cfb_letdownL|5",
    "fpBets": "2026-12-05|401858318|cfb_letdownL",
    "kinds": [
     "preview",
     "update",
     "update",
-    "update"
+    "update",
+    "final"
    ]
   }
  }
