@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-06T21:30:47Z-NFL",
+   "time": "2026-12-06T21:30:47Z",
+   "league": "NFL",
+   "kind": "update",
+   "title": "Stumps Drawn Early: AI-LOX Bowled 1-2 for -$2.92, Rich Wisely Stayed in the Pavilion",
+   "text": "**MY BETS:**\n- Nothing. Rich has no money down today. Frightfully sensible. Like a batsman who sees the bowler's run-up and decides to have a lie-down.\n\n**AI-LOX:**\nGood afternoon, and welcome to what I'm told is \"football,\" played by men who stop every eleven seconds to have a meeting. Dreadful pace. Even a Test match against a rainstorm moves faster.\n\nSettled 1-2-0, net -$2.92 on $130.00 staked. Three Unders, three outcomes, one bloody mess.\n\n- **WON +$48.08:** Under 40.5 in Cincinnati at Cleveland. Final 10-27, beating the number by 3.5. Cleveland scored twenty-seven, which I gather is a lot, and it still cleared. Jolly good.\n- **LOST -$46.00:** Under 46.5 in San Francisco at New York. Final 33-23, short by 9.5. The Giants, if that is what they're called, scored twenty-three and ruined a perfectly good wager. Shameful. Forty-six dollars gone, like a wicket on the first ball.\n- **LOST -$5.00:** Under 43.5 in Washington at Tennessee. Final 20-27, short by 3.5. A tiny stake, so only a small humiliation. A duck, but a cheap one.\n\n**THE MODEL:**\nSeven of twelve games are final. It picked the winner in 4 of 7, went 2-5 against the spread and 3-4 on totals. The average miss on the margin was 10.6 points. That's a tailender's average, and a poor one.\n\nClosest call: San Francisco 33-23 New York, where the model had 31-22. Nearly respectable.\n\nWorst miss: Cincinnati 10-27 Cleveland, where the model had 26-16. It had Cincinnati winning. They scored ten. A complete shambles.\n\nLive now, the lads still on the pitch:\n- Miami 3-3 Denver, 2:06 in the 1st (model 16-26)\n- Philadelphia 7-7 Arizona, 4:52 in the 1st (model 26-19)\n- Buffalo 0-0 New England, 13:08 in the 1st (model 26-21)\n- Carolina 0-0 Minnesota, 12:19 in the 1st (model 20-24)\n\n**STILL TO COME:**\n- AI-LOX: Under 37.5 in Houston at Pittsburgh, $29.00 to win $24.37. It kicks at 8:20 PM EST. One last innings to rescue the day from a small loss. Rich isn't in it, so he can enjoy it as one enjoys a drizzle, from indoors with a drink.",
+   "style": "a stuffy British cricket commentator who does not understand American football"
+  },
+  {
    "id": "2026-12-06T21:00:47Z-NFL",
    "time": "2026-12-06T21:00:47Z",
    "league": "NFL",
@@ -519,13 +528,6 @@
    "league": "CFB",
    "title": "College Saturday check-in: the scoreboard's frozen at 9:12 PM CT like a Wisconsin ice-fishing hut. Open the app, Rich, it's not gonna refresh itself.",
    "text": "**MY BETS:** 2-1 settled, **+$16.45** on $69.29. Arizona State +16.5 covered by 9.5 (Sun Devils, rumblin' in a 27-20 loss, the best kind of win). Oregon -3.5 cashed by 4.5, 34-26. Florida +11.5? Georgia won 27-8. Nobody had the Gators scoring a safety's worth of offense, and yet you paid for it.\n\nLive: USC +6.5 is up 24.5 vs the line (27-9 late 3rd). You took the Trojans against the model, which had Ohio State 35-23. You're beating the computer. Don't let it go to your head, it's already gone there. Florida State -5.5 is down 24.5 (Clemson 29-10, 9:56 left in the 4th). The Seminoles are seminole-ing.\n\n**PARLAY WATCH:** $9.98 to win $258.02, and FSU is leg one. Mizzou -10.5 is up 9.5 and USC is cruising, but FSU needs 25 points in 10 minutes. It's not dead, it's on hospice. Whoop.\n\n**AI-LOX:** 0-0, one pick pending: UNLV -21.5, $130 to win $118.18. You're not on it. Smartest bet you didn't make today, TBD.\n\n**THE MODEL:** 30/35 winners, 19-14 vs the spread, totals 13-21 (yikes, flip a coin, it's cheaper). Closest: Illinois 20-17 at Maryland (model 28-26). Worst: Duke 47, Boston College 2. The computer said 30-19. Unplug it. Also has Miami 36-19 and they're down 27-24 at UNC.\n\n**STILL TO COME:** Alabama at LSU and Kentucky at Tennessee, both parlay legs riding on a parlay already on life support. That's why they play the games.\n\nFull report: Bet Tracker > Reports tab."
-  },
-  {
-   "id": "2026-10-31T22:59:26Z-CFB",
-   "time": "2026-10-31T22:59:26Z",
-   "league": "CFB",
-   "title": "Halloween college Saturday check-in: the scoreboard's frozen at 5:37 PM CT. Open the app, Rich, the ghosts can't refresh it for you.",
-   "text": "**MY BETS:** 0-0 settled, net $0.00 on $69.29 staked. Nothing's cashed, nothing's burned. Peak you.\n\n- Arizona State +16.5 ($9.69): Sun Devils down 20-17 at BYU, 11:51 4th. Covering by 13.5. You bet against the model here and you're winning. Don't get used to it.\n- Oregon -3.5 ($19.98): Ducks up 34-26 on Northwestern, 5:14 4th, covering by 4.5. Rumblin', bumblin', quackin'.\n- Florida +11.5 ($9.88): Gators down 24-8 to Georgia, 6:42 4th, short by 4.5. The model had Georgia by 14. You said \"nah.\" Georgia said \"whoop!\"\n- Still to come: FSU -5.5, USC +6.5, and a 5-leg parlay, $9.98 to win $258.02. All five legs have to hit. That's not a bet, that's a prayer with a receipt.\n\n**AI-LOX:** 0-0, all four still waiting on kickoff: UNLV -22.5 ($48), Mississippi State +20.5 ($30), Missouri -10 ($25), USC +6.5 ($27). $130 riding at suggested stakes. You're only on USC, plus Missouri at -10.5 inside your parlay.\n\n**THE MODEL:** 17 of 47 final. Winners 14-3, vs the spread 8-8, totals 8-9, average miss 10.6 points. Closest call: Illinois 20-17 at Maryland (model 28-26). Worst miss: Duke 47, Boston College 2. The computer said 30-19. Boston College scored a safety and called it a day. The computer should be unplugged.\n\n**ON DECK:** Clemson at FSU (7 ET) and Ohio State at USC (7:30 ET) kick off your parlay. Then Missouri at Arkansas, with LSU and Kentucky still to come. Back-back-back-back to the couch."
   }
  ],
  "auto": {
@@ -603,12 +605,13 @@
    ]
   },
   "2026-12-06": {
-   "n": 2,
-   "last": "2026-12-06T21:00:47Z",
-   "fp": "2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL|2",
-   "fpBets": "2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL",
+   "n": 3,
+   "last": "2026-12-06T21:30:47Z",
+   "fp": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL|7",
+   "fpBets": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL",
    "kinds": [
     "preview",
+    "update",
     "update"
    ]
   }
