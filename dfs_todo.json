@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T21:29:53.250354+00:00",
+ "built": "2026-12-06T22:42:26.009306+00:00",
  "slates": [
   {
    "sport": "NFL",
@@ -261,12 +261,12 @@
      "cash": true
     },
     {
-     "id": 198502064,
-     "name": "NFL Showdown Single Entry $10 Double Up (HOU @ PIT)",
-     "fee": 10,
-     "prize": 3000.0,
+     "id": 198502066,
+     "name": "NFL Showdown $5 Double Up (HOU @ PIT)",
+     "fee": 5,
+     "prize": 1500.0,
      "size": 344,
-     "per_user": 1,
+     "per_user": 10,
      "cash": true
     }
    ]
