@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-07T00:30:47Z-NFL",
+   "time": "2026-12-07T00:30:47Z",
+   "league": "NFL",
+   "kind": "update",
+   "title": "Listen, Kid: AI-LOX Is 1-2 for -$2.92 and Pass Me the Gravy, I'm Not Done Talking About Unders",
+   "text": "**AI-LOX:**\n\nSit down. No, SIT. Let me tell you about this robot of yours, because nobody else at this table will listen. Settled 1-2-0, down $2.92 on $130.00 staked. Rich bet none of it, which is the smartest thing he's done all year, and I've seen him eat gas station sushi.\n\n- **WON +$48.08:** UNDER 40.5 in CIN @ CLE. Cincinnati 10, Cleveland 27. Beat the number by 3.5. Even a broken clock, people! Even a broken clock!\n- **LOST -$46.00:** UNDER 46.5 in SF @ NYG. San Francisco 33, New York 23. Missed by 9.5. Fifty-six points. The Giants helped score *twenty-three*. Nobody asked them to!\n- **LOST -$5.00:** UNDER 43.5 in WAS @ TEN. Washington 20, Tennessee 27. Missed by 3.5. Five bucks. A tip. The robot tipped the sportsbook.\n\n**THE MODEL:**\n\nNine of twelve are final and this thing picked 5 winners out of 9. Against the spread it's 2-7. TWO AND SEVEN. My dog picks better and he eats his own shit. Totals are 5-4, so it's basically a coin that went to college. Average miss on the margin: 11.5 points.\n\n- Closest: San Francisco 33-23 (model had 31-22). Fine, a stopped clock again.\n- Worst: Cincinnati 10-27 Cleveland. Model had 26-16. Cleveland, the Browns, covering my whole drunk soul.\n- Live: Buffalo 24, New England 26 with 0:33 left in the 4th (model had Buffalo 26-21). Carolina 17, Minnesota 30 with 2:00 left in the 4th (model had 20-24). Ha! Wrong again!\n\n**STILL TO COME:**\n\n- AI-LOX UNDER 37.5 in HOU @ PIT, $29.00 to win $24.37. Kicks 8:20 PM EST. Pittsburgh is gonna score fourteen and it'll all be fine. Or it won't. Pour me another.",
+   "style": "a drunk uncle at Thanksgiving who will not shut up about these bets"
+  },
+  {
    "id": "2026-12-06T21:30:47Z-NFL",
    "time": "2026-12-06T21:30:47Z",
    "league": "NFL",
@@ -521,13 +530,6 @@
    "league": "NFL",
    "title": "Halftime-ish report: the scoreboard froze at 1:01 PM CT, so open the Bet Tracker app, Rich, before I start reporting on games from last week.",
    "text": "**MY BETS:** 0-0 settled, $0.00 net on $49.06 staked. Nothing's cashed yet, so you haven't lost money. Yet. Give it time.\n\n**The 2-leg parlay** ($24.40 to win $17.16) is alive and rumblin'. Raiders +8.5 trail the Jets 19-14 late in the 2nd, covering by 3.5. Falcons +8.5 trail the Bucs 6-0 with ZERO points, covering by 2.5. Your whole parlay is held up by the Falcons' offense not scoring. That's not a strategy, that's a hostage situation. Both have to hold for 30 more minutes.\n\n**Ravens moneyline** ($9.84 to win $15.58) is losing 10-7 at Buffalo early in the 2nd. Down 3, very fixable. Whoop.\n\n**Patriots-Dolphins UNDER 42.5** ($14.82 to win $11.18) hasn't kicked off. Your only unbeaten bet is the one nobody's played yet.\n\n**AI-LOX:** None today. The computer looked at the board and went quiet, which is the smartest thing either of us has done all season.\n\n**THE MODEL:** 0 of 12 final, so no record yet. Live trouble: we had Cincy over Tennessee 30-19, and the Titans lead 13-7. We had Arizona scoring 24, and they have 0 vs Dallas' 14. Indy, model said 19, has 0. Unplug me now, save time. Bright spot: Bills-Ravens, called 28-28, is 10-7. Close enough to brag about in a bar where nobody checks.\n\n**Second half:** Falcons and Raiders stay inside 8.5, Ravens score once more than Buffalo, and Pats-Fins play a boring one. That's why they play the games."
-  },
-  {
-   "id": "2026-11-01T02:59:11Z-CFB",
-   "time": "2026-11-01T02:59:11Z",
-   "league": "CFB",
-   "title": "College Saturday check-in: the scoreboard's frozen at 9:12 PM CT like a Wisconsin ice-fishing hut. Open the app, Rich, it's not gonna refresh itself.",
-   "text": "**MY BETS:** 2-1 settled, **+$16.45** on $69.29. Arizona State +16.5 covered by 9.5 (Sun Devils, rumblin' in a 27-20 loss, the best kind of win). Oregon -3.5 cashed by 4.5, 34-26. Florida +11.5? Georgia won 27-8. Nobody had the Gators scoring a safety's worth of offense, and yet you paid for it.\n\nLive: USC +6.5 is up 24.5 vs the line (27-9 late 3rd). You took the Trojans against the model, which had Ohio State 35-23. You're beating the computer. Don't let it go to your head, it's already gone there. Florida State -5.5 is down 24.5 (Clemson 29-10, 9:56 left in the 4th). The Seminoles are seminole-ing.\n\n**PARLAY WATCH:** $9.98 to win $258.02, and FSU is leg one. Mizzou -10.5 is up 9.5 and USC is cruising, but FSU needs 25 points in 10 minutes. It's not dead, it's on hospice. Whoop.\n\n**AI-LOX:** 0-0, one pick pending: UNLV -21.5, $130 to win $118.18. You're not on it. Smartest bet you didn't make today, TBD.\n\n**THE MODEL:** 30/35 winners, 19-14 vs the spread, totals 13-21 (yikes, flip a coin, it's cheaper). Closest: Illinois 20-17 at Maryland (model 28-26). Worst: Duke 47, Boston College 2. The computer said 30-19. Unplug it. Also has Miami 36-19 and they're down 27-24 at UNC.\n\n**STILL TO COME:** Alabama at LSU and Kentucky at Tennessee, both parlay legs riding on a parlay already on life support. That's why they play the games.\n\nFull report: Bet Tracker > Reports tab."
   }
  ],
  "auto": {
@@ -605,12 +607,13 @@
    ]
   },
   "2026-12-06": {
-   "n": 3,
-   "last": "2026-12-06T21:30:47Z",
-   "fp": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL|7",
+   "n": 4,
+   "last": "2026-12-07T00:30:47Z",
+   "fp": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL|9",
    "fpBets": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL",
    "kinds": [
     "preview",
+    "update",
     "update",
     "update"
    ]
