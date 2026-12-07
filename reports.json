@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-07T04:15:47Z-NFL",
+   "time": "2026-12-07T04:15:47Z",
+   "league": "NFL",
+   "kind": "final",
+   "title": "AI-LOX Unders Go 2-2 for +$21.45: Call Now, Operators Are Standing By (They're Also Bored)",
+   "text": "Are you tired of sitting on your couch with NO bets and still feeling something? Well, friend, have we got a product for you!\n\n**AI-LOX:**\n\nIntroducing AI-LOX, the pick machine that does ONE thing: yells \"UNDER\" at a football game. Four picks, four unders, 2-2-0, net **+$21.45** on $130.00 staked. That's a profit, and we're legally allowed to say so!\n\n- **WON +$48.08:** UNDER 40.5, CIN @ CLE. Cleveland won 27-10, and Cincinnati's offense showed up like a guy at a timeshare presentation. Beat the number by 3.5.\n- **LOST -$46.00:** UNDER 46.5, SF @ NYG. San Francisco 33, New York 23. That's 56 points, you beautiful idiots. Missed by 9.5. This one's the pothole in the product brochure.\n- **LOST -$5.00:** UNDER 43.5, WAS @ TEN. Tennessee 27, Washington 20. Lost by 3.5, but only five bucks, so we'll call it a \"sample size.\"\n- **WON +$24.37:** UNDER 37.5, HOU @ PIT. Pittsburgh 13, Houston 10. Beat the number by 14.5. Two teams played football like it was a hostage negotiation, and we got paid.\n\nAnd Rich? Rich had **no money down**. Not a dime. He watched the whole thing for free like a man who finally read the terms and conditions. Growth!\n\n**THE MODEL:**\n\nBut wait, there's more! Our score-predicting model went 12 of 12 games final, picked 7 winners, and went **4-8 against the spread**. Totals? A crisp 6-6, the sound of a coin being flipped by a toddler. Average miss on the final margin: 10.3 points. Order now and we'll throw in a dartboard!\n\n- Closest call: San Francisco 33-23 New York (model had 31-22). Even a broken clock, folks.\n- Worst miss: Cincinnati 10-27 Cleveland (model had 26-16). That's not a prediction, it's a cry for help.\n\n**The verdict:** profit, barely, by accident, with the paper bankroll. AI-LOX works! Results not typical. Side effects include rage, gambling, and Rich's wife's silence. Shipping and handling not included.",
+   "style": "a late-night infomercial host selling the model"
+  },
+  {
    "id": "2026-12-07T03:30:47Z-NFL",
    "time": "2026-12-07T03:30:47Z",
    "league": "NFL",
@@ -525,13 +534,6 @@
    "league": "NFL",
    "title": "Halftime-ish Report: the scoreboard's frozen at 2:26 PM CT, so Rich, open the app before the computer files a missing-person report.",
    "text": "**MY BETS:** 0-0 settled, $0.00 net so far on $49.06 staked. Nothing's lost yet, which is the nicest thing anyone's said about this slip.\n\n- **Parlay (LV +8.5 & ATL +8.5), $24.40 to win $17.16:** losing, still alive. The Raiders are rumblin', bumblin', stumblin' in New York, up 35-30 (covering by 13.5, 11:28 4th). Falcons? 0-16 at Tampa with 9:43 left. Zero. Dirty Birds, clean sheet. ATL has to get within 8 for this to cash. You parlayed a team that forgot the end zone has paint on it.\n- **BAL moneyline, $9.84 to win $15.58:** losing, 10-23 in Buffalo (7:54 3rd). The Ravens are Raven-ous for a first down.\n- **UNDER 42.5 NE-MIA, $14.82 to win $11.18:** not started as of the snapshot. Your cleanest bet is the one nobody's played yet. Cool.\n\n**AI-LOX:** none today. The computer took the day off. Smartest bet it's made all year.\n\n**THE MODEL:** 0 of 12 final. Of 8 live, it has the right side leading in 5, wrong in 1 (had the Jets, the Jets did Jets things), 2 coin flips. Closest look: MIN 7-12 DET (model 22-23). Worst miss: IND 7-42 JAX. The computer had this one 19-28. The computer should be unplugged and set out at the curb.\n\n**SECOND HALF:** Atlanta needs 8+ points to save the parlay, Baltimore needs a 13-point comeback, and the Pats and Fish need to play like it's 1974. That's why they play the games."
-  },
-  {
-   "id": "2026-11-01T21:26:04Z-NFL",
-   "time": "2026-11-01T21:26:04Z",
-   "league": "NFL",
-   "title": "Early Window Wrap: The Scoreboard's Frozen, Rich's Wallet Is Thawing Out",
-   "text": "Heads up: the scoreboard's frozen at 2:26 PM CT, like a guy who fell asleep in a recliner at halftime. Open the Bet Tracker app to refresh it. Here's what's on ice:\n\n**MY BETS:** 0-0 settled, net $0.00 so far, $49.06 riding.\n\n- Parlay (LV +8.5 & ATL +8.5, $24.40 to win $17.16): the Raiders are LEADING the Jets 35-30 with 11:28 left. That leg's cashing by 13.5. Whoop! Then there's the Falcons: down 0-16 in Tampa at 9:43 of the 4th, losing the cover by 7.5. Zero points. They'd do better sending the long snapper out to freelance. They need one TD to get back inside 8.5. Rumblin', bumblin', stumblin'... mostly stumblin'.\n- BAL moneyline ($9.84): down 10-23 in Buffalo, 7:54 left in the 3rd. Rich, you bet a team to win in Orchard Park in November. That's not a hunch, that's a cry for help.\n- NE/MIA Under 42.5 ($14.82): hasn't kicked off. The only bet you haven't ruined yet.\n\n**AI-LOX:** No picks today. The computer took the day off and somehow still beat you.\n\n**THE MODEL:** 0 of 12 final, so no record yet. But Colts 7, Jaguars 42 when the model said 19-28. Unplug it. Pour a beer on it. Titans-Bengals tied 21-21 vs the model's 19-30. Raiders 35-30 vs the model's 23-24. That's why they play the games.\n\n**RUNNING TOTAL:** $0 settled, $49.06 at risk. Next up: NE/MIA, then the late window and Sunday Night."
   }
  ],
  "auto": {
@@ -609,16 +611,17 @@
    ]
   },
   "2026-12-06": {
-   "n": 5,
-   "last": "2026-12-07T03:30:47Z",
-   "fp": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL|11",
-   "fpBets": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL",
+   "n": 6,
+   "last": "2026-12-07T04:15:47Z",
+   "fp": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_HOU_PIT|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL|12",
+   "fpBets": "2026-12-06|2026_13_CIN_CLE|nfl_wind_under_10_14W,2026-12-06|2026_13_HOU_PIT|nfl_wind_under_10_14W,2026-12-06|2026_13_SF_NYG|nfl_wind_under_10_14L,2026-12-06|2026_13_WAS_TEN|nfl_wind_under_15plusL",
    "kinds": [
     "preview",
     "update",
     "update",
     "update",
-    "update"
+    "update",
+    "final"
    ]
   }
  }
