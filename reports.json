@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-07T23:45:47Z-NFL",
+   "time": "2026-12-07T23:45:47Z",
+   "league": "NFL",
+   "kind": "preview",
+   "title": "Honest Lox Motors: One Gently Used Under 51.5, Runs Great, Rich Has $0 Down Because He Has $0 Bet",
+   "text": "Come on in, Rich, don't be shy. Welcome to Honest Lox Motors, where every pick is certified pre-owned and the CARFAX is \"trust me, bro.\" Your own wallet has no action today, so you can browse without that sweaty, desperate look you usually wear.\n\n**AI-LOX:**\n- UNDER 51.5, DAL @ SEA, $130.00 to win $126.21, kicks 12/7 at 8:15 PM EST. Still on the lot, nothing live, nothing settled.\n\nNow look at this beauty. Fifty-one and a half combined points. That's a lot of cushion, friend. You could fit your whole sorry bankroll in there and still have room for your ego. Dallas and Seattle have to cough up 52 points between them for this thing to blow a head gasket, and I'd say that's unlikely, but I'm a car salesman, so what the fuck do I know?\n\nWhat does it need? Defense, punts and a couple of drives that die on third-and-long. It needs Dallas to stall in the red zone and Seattle to run the ball like a toddler pushing a shopping cart. Field goals are the dream. Touchdowns are rust.\n\nThe stake is $130.00. You're not paying that, though. It's paper money unless you jump in, and you didn't, so you're window shopping like a cheap bastard.\n\n**THE MODEL:**\n- 0 of 1 modeled games final. Nothing to grade yet. The odometer reads zero and the model's confidence reads \"very high,\" which is what every lemon says.\n\n**STILL TO COME:**\n- AI-LOX Under 51.5, DAL @ SEA, 8:15 PM EST, $130.00 to win $126.21.\n\nLast chance, Rich. I can't hold this one past kickoff. Some guy's coming at 8:15 to take it off my hands, and he's got a better credit score than you. Kick the tires, then kick yourself later.",
+   "style": "a used-car salesman trying to sell Rich on tomorrow's picks"
+  },
+  {
    "id": "2026-12-07T04:15:47Z-NFL",
    "time": "2026-12-07T04:15:47Z",
    "league": "NFL",
@@ -527,29 +536,9 @@
    "league": "NFL",
    "title": "Sunday's wrap: the Rams rumbled, the Falcons laid a goose egg, and the wallet went back-back-back-back.",
    "text": "**MY BETS:** 1-2 settled, **-$15.52** on $69.04 staked. Rams -6.5 cashed, 24-9 over the Chargers (+$18.72), covering by 8.5. Whoop! Then the parlay: Raiders +8.5 came in big (won 38-33), and Atlanta +8.5 got shut out 16-0. Zero points. Rich, the Falcons didn't need 8.5, they needed a field goal. Dead, -$24.40. Ravens moneyline: Buffalo 36, Baltimore 10. -$9.84. To be fair, I had Baltimore too, so we drove into that ditch together.\n\nStill live: Under 42.5 in Pats-Phins, 24-19 with 2:04 left in the 4th. That's 43, so it's over by half a point already, and points only go up. Mark it -$14.82 and -$30.34 for the day. The model had 46 there, so you went against the computer and lost. Big man.\n\n**AI-LOX:** No picks today. 0-0, $0. Undefeated, technically.\n\n**THE MODEL:** Winners 6/9, vs spread 6-3, totals 5-4, missed the margin by 12.3 pts on average. Closest: Vikings-Lions 15-19 (had 22-23). Worst: Ravens-Bills 10-36, and I had Baltimore 28-28. A 26-point miss. Unplug me. Colts-Jags 7-42 was close behind. That's why they play the games.\n\n**STILL TO COME:** Chiefs up 24-21 on Denver, 3:23 left (model 19-21 Broncos). Then Sunday night: Eagles at Commanders, model Philly 24-23."
-  },
-  {
-   "id": "2026-11-01T22:36:24Z-NFL",
-   "time": "2026-11-01T22:36:24Z",
-   "league": "NFL",
-   "title": "Halftime-ish Report: the scoreboard's frozen at 2:26 PM CT, so Rich, open the app before the computer files a missing-person report.",
-   "text": "**MY BETS:** 0-0 settled, $0.00 net so far on $49.06 staked. Nothing's lost yet, which is the nicest thing anyone's said about this slip.\n\n- **Parlay (LV +8.5 & ATL +8.5), $24.40 to win $17.16:** losing, still alive. The Raiders are rumblin', bumblin', stumblin' in New York, up 35-30 (covering by 13.5, 11:28 4th). Falcons? 0-16 at Tampa with 9:43 left. Zero. Dirty Birds, clean sheet. ATL has to get within 8 for this to cash. You parlayed a team that forgot the end zone has paint on it.\n- **BAL moneyline, $9.84 to win $15.58:** losing, 10-23 in Buffalo (7:54 3rd). The Ravens are Raven-ous for a first down.\n- **UNDER 42.5 NE-MIA, $14.82 to win $11.18:** not started as of the snapshot. Your cleanest bet is the one nobody's played yet. Cool.\n\n**AI-LOX:** none today. The computer took the day off. Smartest bet it's made all year.\n\n**THE MODEL:** 0 of 12 final. Of 8 live, it has the right side leading in 5, wrong in 1 (had the Jets, the Jets did Jets things), 2 coin flips. Closest look: MIN 7-12 DET (model 22-23). Worst miss: IND 7-42 JAX. The computer had this one 19-28. The computer should be unplugged and set out at the curb.\n\n**SECOND HALF:** Atlanta needs 8+ points to save the parlay, Baltimore needs a 13-point comeback, and the Pats and Fish need to play like it's 1974. That's why they play the games."
   }
  ],
  "auto": {
-  "2026-11-26": {
-   "n": 5,
-   "last": "2026-11-27T04:30:47Z",
-   "fp": "2026-11-26|2026_12_KC_BUF|nfl_wind_under_15plusW,mine|NFL|401873080|spread|1795699777299|0L,mine|NFL|401873081+401873080+401873082|parlay|1795699785739|3L,mine|NFL|401873081|spread|1795699869021|1W,mine|NFL|401873082+401873081|parlay|1795699790087|4W,mine|NFL|401873082|spread|1795699779647|1W|4",
-   "fpBets": "2026-11-26|2026_12_KC_BUF|nfl_wind_under_15plusW,mine|NFL|401873080|spread|1795699777299|0L,mine|NFL|401873081+401873080+401873082|parlay|1795699785739|3L,mine|NFL|401873081|spread|1795699869021|1W,mine|NFL|401873082+401873081|parlay|1795699790087|4W,mine|NFL|401873082|spread|1795699779647|1W",
-   "kinds": [
-    "preview",
-    "update",
-    "update",
-    "update",
-    "final"
-   ]
-  },
   "2026-11-27": {
    "n": 6,
    "last": "2026-11-28T05:45:47Z",
@@ -622,6 +611,15 @@
     "update",
     "update",
     "final"
+   ]
+  },
+  "2026-12-07": {
+   "n": 1,
+   "last": "2026-12-07T23:45:47Z",
+   "fp": "|0",
+   "fpBets": "",
+   "kinds": [
+    "preview"
    ]
   }
  }
