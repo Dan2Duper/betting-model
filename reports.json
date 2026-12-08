@@ -2,6 +2,15 @@
  "_note": "Written automatically by the relay (and by Claude); newest first; the Bet Tracker Reports tab reads this.",
  "reports": [
   {
+   "id": "2026-12-08T04:15:47Z-NFL",
+   "time": "2026-12-08T04:15:47Z",
+   "league": "NFL",
+   "kind": "final",
+   "title": "We Gather Today to Mourn the $126.21 Rich Never Bet: Gone Too Soon, Never Born, Dallas Scored 10",
+   "text": "Dearly beloved, we are gathered here on a Monday night to say goodbye to money. Specifically the money that never got to live, because Rich kept it in his pocket like a coward.\n\n**MY BETS:**\n- Nothing today. Rich put $0 on the board. The deceased had no wallet, no ticket and no dignity. It was never born and now it's dead anyway, which takes talent.\n\n**AI-LOX:**\n- WON +$126.21: UNDER 51.5, DAL @ SEA. $130.00 staked to win $126.21. Dallas 10, Seattle 36, Final.\n\nLet us remember the $126.21 fondly. It was a good number. It was warm and it was ready to work. It beat the total by 5.5 points, and then it died of paper. Nobody ever got to spend it. Somewhere, a bartender will never know what he missed.\n\nDallas gave us 10 points. Ten. That's an offense dying in its sleep, and we are all better for having watched it. Seattle did the heavy lifting with 36 and still let the Under cash, which is the most polite thing a winning team has ever done to Rich's feelings. The Under cashed on a night when one team put up 36. Think about that while you stare at your empty betting balance.\n\nRich, you magnificent bastard. You sat on your hands while the model went 1-0 on a bet it didn't need your help with. It's like watching a man refuse a free blowjob because he didn't feel like unzipping. The AI-LOX record for the day is 1-0-0, net +$126.21 on $130.00 staked. The real record is a big dumb zero.\n\n**THE MODEL:**\n- 1 of 1 winners picked. 1-0 against the spread. 1-0 on totals.\n- Closest call: Dallas 10, Seattle 36. The model had 22-29, so it nailed the result and missed the actual score by an average of 19.1 points on the final margin. Right for the wrong reasons, as always.\n\nRest in peace, sweet phantom cash. You were never in the account, but you will always be in our hearts, and also in Seattle's garbage time.\n\nAshes to ashes. Under to under. Rich, put some real money down next time.",
+   "style": "a funeral eulogy for the money"
+  },
+  {
    "id": "2026-12-07T23:45:47Z-NFL",
    "time": "2026-12-07T23:45:47Z",
    "league": "NFL",
@@ -529,13 +538,6 @@
    "league": "NFL",
    "title": "Sunday Night Final: The Scoreboard Is Frozen Like a Bills Tailgate in January",
    "text": "The data's frozen at 6:19 PM CT, 4+ hours ago. Rich, open the Bet Tracker app so it updates. Until then, this is the news from before Eagles-Commanders kicked off.\n\n**MY BETS:** 1-2 settled, **-$15.52** on $69.04 staked. No bet on the night game, so the one sane decision of your day was not betting it.\n- **WIN:** Rams -6.5 won 24-9, covered by 8.5. Rumblin', bumblin', cashin' $18.72. Whoop!\n- **DEAD:** 2-leg parlay ($24.40). Raiders +8.5 cashed with room to spare, then the Falcons got shut out 0-16 and missed by 7.5. Classic parlay: one leg's a racehorse, the other one's at the glue factory.\n- **LOSS:** Ravens moneyline ($9.84) lost 10-36. Off by 26. That's not a hunch, that's a cry for help.\n- **SWEATING:** Under 42.5 in Pats-Dolphins. 24-19 with 2:04 left, over by half a point. Nobody knows how that one ended, and that includes the app.\n\n**AI-LOX:** No picks today, so no $. The computer took a personal day and still lost less money than you.\n\n**THE MODEL:** 6/9 winners, 6-3 vs the spread, 5-4 on totals, average miss of 12.3 points.\n- Closest: Vikings 15-19 Lions (had it 22-23).\n- Worst: Ravens 10-36 Bills. The computer called it a 28-28 TIE. The computer should be unplugged and left out by the curb.\n- Tonight: Model likes Philly 24-23 straight up against Washington -6, and 46 points against a 40.5 total. Final unknown, see above.\n\nThat's why they play the games. Somebody please open the app."
-  },
-  {
-   "id": "2026-11-02T00:26:59Z-NFL",
-   "time": "2026-11-02T00:26:59Z",
-   "league": "NFL",
-   "title": "Sunday's wrap: the Rams rumbled, the Falcons laid a goose egg, and the wallet went back-back-back-back.",
-   "text": "**MY BETS:** 1-2 settled, **-$15.52** on $69.04 staked. Rams -6.5 cashed, 24-9 over the Chargers (+$18.72), covering by 8.5. Whoop! Then the parlay: Raiders +8.5 came in big (won 38-33), and Atlanta +8.5 got shut out 16-0. Zero points. Rich, the Falcons didn't need 8.5, they needed a field goal. Dead, -$24.40. Ravens moneyline: Buffalo 36, Baltimore 10. -$9.84. To be fair, I had Baltimore too, so we drove into that ditch together.\n\nStill live: Under 42.5 in Pats-Phins, 24-19 with 2:04 left in the 4th. That's 43, so it's over by half a point already, and points only go up. Mark it -$14.82 and -$30.34 for the day. The model had 46 there, so you went against the computer and lost. Big man.\n\n**AI-LOX:** No picks today. 0-0, $0. Undefeated, technically.\n\n**THE MODEL:** Winners 6/9, vs spread 6-3, totals 5-4, missed the margin by 12.3 pts on average. Closest: Vikings-Lions 15-19 (had 22-23). Worst: Ravens-Bills 10-36, and I had Baltimore 28-28. A 26-point miss. Unplug me. Colts-Jags 7-42 was close behind. That's why they play the games.\n\n**STILL TO COME:** Chiefs up 24-21 on Denver, 3:23 left (model 19-21 Broncos). Then Sunday night: Eagles at Commanders, model Philly 24-23."
   }
  ],
  "auto": {
@@ -614,12 +616,13 @@
    ]
   },
   "2026-12-07": {
-   "n": 1,
-   "last": "2026-12-07T23:45:47Z",
-   "fp": "|0",
-   "fpBets": "",
+   "n": 2,
+   "last": "2026-12-08T04:15:47Z",
+   "fp": "2026-12-07|2026_13_DAL_SEA|nfl_wind_under_10_14W|1",
+   "fpBets": "2026-12-07|2026_13_DAL_SEA|nfl_wind_under_10_14W",
    "kinds": [
-    "preview"
+    "preview",
+    "final"
    ]
   }
  }
