@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T06:49:26.430202+00:00",
+ "built": "2026-12-12T06:46:29.053303+00:00",
  "slates": [
   {
    "sport": "NFL",
@@ -144,12 +144,12 @@
      "cash": false
     },
     {
-     "id": 198644037,
-     "name": "NFL $25K Spy [Single Entry] (Early Only)",
-     "fee": 100,
+     "id": 198644171,
+     "name": "NFL $25K Play-Action [20 Entry Max] (Early Only)",
+     "fee": 3,
      "prize": 25000.0,
-     "size": 277,
-     "per_user": 1,
+     "size": 9908,
+     "per_user": 20,
      "cash": false
     },
     {
@@ -207,21 +207,21 @@
      "cash": false
     },
     {
-     "id": 198644077,
-     "name": "NFL $3K Flea Flicker [$1K to 1st] (Sun-Mon)",
-     "fee": 5,
-     "prize": 3000.0,
-     "size": 713,
-     "per_user": 21,
-     "cash": false
-    },
-    {
      "id": 198644083,
      "name": "NFL $3K Fair Catch [Single Entry] (Sun-Mon)",
      "fee": 12,
      "prize": 3000.0,
      "size": 294,
      "per_user": 1,
+     "cash": false
+    },
+    {
+     "id": 198644077,
+     "name": "NFL $3K Flea Flicker [$1K to 1st] (Sun-Mon)",
+     "fee": 5,
+     "prize": 3000.0,
+     "size": 713,
+     "per_user": 21,
      "cash": false
     },
     {
@@ -1458,6 +1458,15 @@
      "cash": false
     },
     {
+     "id": 198675586,
+     "name": "NFL Showdown $1K Play-Action (LAC @ LV)",
+     "fee": 3,
+     "prize": 1000.0,
+     "size": 396,
+     "per_user": 11,
+     "cash": false
+    },
+    {
      "id": 198675582,
      "name": "NFL Showdown $1K Huddle [Single Entry] (LAC @ LV)",
      "fee": 5,
@@ -1473,15 +1482,6 @@
      "prize": 1000.0,
      "size": 237,
      "per_user": 7,
-     "cash": false
-    },
-    {
-     "id": 198675586,
-     "name": "NFL Showdown $1K Play-Action (LAC @ LV)",
-     "fee": 3,
-     "prize": 1000.0,
-     "size": 396,
-     "per_user": 11,
      "cash": false
     },
     {
@@ -1728,21 +1728,21 @@
      "cash": false
     },
     {
-     "id": 198706564,
-     "name": "NFL Showdown $150K Play-Action [20 Entry Max] (BUF @ GB)",
-     "fee": 3,
-     "prize": 150000.0,
-     "size": 59453,
-     "per_user": 20,
-     "cash": false
-    },
-    {
      "id": 198706563,
      "name": "NFL Showdown $150K Flea Flicker [$25K to 1st] (BUF @ GB)",
      "fee": 5,
      "prize": 150000.0,
      "size": 35671,
      "per_user": 150,
+     "cash": false
+    },
+    {
+     "id": 198706564,
+     "name": "NFL Showdown $150K Play-Action [20 Entry Max] (BUF @ GB)",
+     "fee": 3,
+     "prize": 150000.0,
+     "size": 59453,
+     "per_user": 20,
      "cash": false
     },
     {
