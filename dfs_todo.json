@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T04:37:59.095431+00:00",
+ "built": "2026-12-14T06:15:22.933987+00:00",
  "slates": [
   {
    "sport": "NFL",
@@ -42,6 +42,15 @@
      "prize": 80000.0,
      "size": 95124,
      "per_user": 20,
+     "cash": false
+    },
+    {
+     "id": 198804553,
+     "name": "NFL FREE 200-Player",
+     "fee": 0,
+     "prize": 0,
+     "size": 200,
+     "per_user": 1,
      "cash": false
     }
    ]
