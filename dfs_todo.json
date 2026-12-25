@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T19:40:49.150748+00:00",
+ "built": "2026-12-25T19:28:00.352868+00:00",
  "slates": [
   {
    "sport": "NFL",
@@ -27,21 +27,21 @@
      "cash": false
     },
     {
-     "id": 199065996,
-     "name": "NFL $400K Spy [$100K to 1st, Single Entry]",
-     "fee": 100,
-     "prize": 400000.0,
-     "size": 4444,
-     "per_user": 1,
-     "cash": false
-    },
-    {
      "id": 199049579,
      "name": "NFL $400K Play-Action [20 Entry Max]",
      "fee": 3,
      "prize": 400000.0,
      "size": 158541,
      "per_user": 20,
+     "cash": false
+    },
+    {
+     "id": 199065996,
+     "name": "NFL $400K Spy [$100K to 1st, Single Entry]",
+     "fee": 100,
+     "prize": 400000.0,
+     "size": 4444,
+     "per_user": 1,
      "cash": false
     },
     {
@@ -54,12 +54,12 @@
      "cash": false
     },
     {
-     "id": 199066005,
-     "name": "NFL $125K Fair Catch [Single Entry]",
-     "fee": 12,
+     "id": 199065972,
+     "name": "NFL $125K mini-MAX [150 Entry Max]",
+     "fee": 0.5,
      "prize": 125000.0,
-     "size": 12254,
-     "per_user": 1,
+     "size": 297265,
+     "per_user": 150,
      "cash": false
     },
     {
@@ -86,186 +86,6 @@
      "fee": 10,
      "prize": 25000.0,
      "size": 2873,
-     "per_user": 1,
-     "cash": true
-    }
-   ]
-  },
-  {
-   "sport": "NFL",
-   "kind": "classic",
-   "dg": 158532,
-   "label": "Thu-Mon Thu 8:15PM",
-   "url": "https://api.draftkings.com/draftgroups/v1/draftgroups/158532/draftables",
-   "contests": [
-    {
-     "id": 199150672,
-     "name": "NFL $4K Huddle [Single Entry] (Thu-Mon)",
-     "fee": 5,
-     "prize": 4000.0,
-     "size": 951,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199153493,
-     "name": "NFL $3K Pylon [Single Entry] (Thu-Mon)",
-     "fee": 3,
-     "prize": 3000.0,
-     "size": 1189,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199080950,
-     "name": "NFL $2.5K First Down (Thu-Mon)",
-     "fee": 1,
-     "prize": 2500.0,
-     "size": 2972,
-     "per_user": 20,
-     "cash": false
-    },
-    {
-     "id": 199080951,
-     "name": "NFL $2.1K mini-MAX [150 Entry Max] (Thu-Mon)",
-     "fee": 0.5,
-     "prize": 2150.0,
-     "size": 5112,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199080954,
-     "name": "NFL $2K Hard Count [3 Entry Max] (Thu-Mon)",
-     "fee": 20,
-     "prize": 2000.0,
-     "size": 117,
-     "per_user": 3,
-     "cash": false
-    },
-    {
-     "id": 199148239,
-     "name": "NFL $10 200-Player (Top 20 Win) (Thu-Mon)",
-     "fee": 10,
-     "prize": 1800.0,
-     "size": 200,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199080969,
-     "name": "NFL $2 Double Up (Thu-Mon)",
-     "fee": 2,
-     "prize": 400.0,
-     "size": 229,
-     "per_user": 6,
-     "cash": true
-    },
-    {
-     "id": 199080967,
-     "name": "NFL $5 Double Up (Thu-Mon)",
-     "fee": 5,
-     "prize": 500.0,
-     "size": 114,
-     "per_user": 3,
-     "cash": true
-    },
-    {
-     "id": 199155935,
-     "name": "NFL Single Entry $10 Double Up (Thu-Mon)",
-     "fee": 10,
-     "prize": 1000.0,
-     "size": 114,
-     "per_user": 1,
-     "cash": true
-    }
-   ]
-  },
-  {
-   "sport": "NFL",
-   "kind": "classic",
-   "dg": 158575,
-   "label": "Fri Fri 1:00PM",
-   "url": "https://api.draftkings.com/draftgroups/v1/draftgroups/158575/draftables",
-   "contests": [
-    {
-     "id": 199049914,
-     "name": "NFL $2.25M Merry Millionaire [$1M to 1st] (Fri)",
-     "fee": 25,
-     "prize": 2250000.0,
-     "size": 105882,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199049911,
-     "name": "NFL $300K Flea Flicker [$50K to 1st] (Fri)",
-     "fee": 5,
-     "prize": 300000.0,
-     "size": 71343,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199049909,
-     "name": "NFL $250K Sleigh-Action [20 Entry Max] (Fri)",
-     "fee": 3,
-     "prize": 250000.0,
-     "size": 99088,
-     "per_user": 20,
-     "cash": false
-    },
-    {
-     "id": 199067260,
-     "name": "NFL $200K Spy [$50K to 1st, Single Entry] (Fri)",
-     "fee": 100,
-     "prize": 200000.0,
-     "size": 2222,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199067241,
-     "name": "NFL $100K mini-MAX [150 Entry Max] (Fri)",
-     "fee": 0.5,
-     "prize": 100000.0,
-     "size": 237812,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199067246,
-     "name": "NFL $100K Bootleg [$20K to 1st] (Fri)",
-     "fee": 33,
-     "prize": 100000.0,
-     "size": 3533,
-     "per_user": 105,
-     "cash": false
-    },
-    {
-     "id": 199067294,
-     "name": "NFL $2 Double Up (Fri)",
-     "fee": 2,
-     "prize": 4000.0,
-     "size": 2298,
-     "per_user": 20,
-     "cash": true
-    },
-    {
-     "id": 199067291,
-     "name": "NFL Single Entry $5 Double Up (Fri)",
-     "fee": 5,
-     "prize": 6000.0,
-     "size": 1379,
-     "per_user": 1,
-     "cash": true
-    },
-    {
-     "id": 199067283,
-     "name": "NFL Single Entry $25 Double Up (Fri)",
-     "fee": 25,
-     "prize": 15000.0,
-     "size": 689,
      "per_user": 1,
      "cash": true
     }
@@ -306,21 +126,21 @@
      "cash": false
     },
     {
-     "id": 199067998,
-     "name": "NFL $15K Spy [Single Entry] (Afternoon)",
-     "fee": 100,
-     "prize": 15000.0,
-     "size": 166,
-     "per_user": 1,
-     "cash": false
-    },
-    {
      "id": 199067988,
      "name": "NFL $15K Bootleg [$3K to 1st] (Afternoon)",
      "fee": 33,
      "prize": 15000.0,
      "size": 530,
      "per_user": 15,
+     "cash": false
+    },
+    {
+     "id": 199067998,
+     "name": "NFL $15K Spy [Single Entry] (Afternoon)",
+     "fee": 100,
+     "prize": 15000.0,
+     "size": 166,
+     "per_user": 1,
      "cash": false
     },
     {
@@ -994,205 +814,16 @@
   {
    "sport": "NFL",
    "kind": "showdown",
-   "dg": 158538,
-   "label": "HOU @ PHI Thu 8:15PM",
-   "url": "https://api.draftkings.com/draftgroups/v1/draftgroups/158538/draftables",
-   "contests": [
-    {
-     "id": 199081351,
-     "name": "NFL Showdown $1M Thursday Night Showdown [$250K to 1st] (HOU @ PHI)",
-     "fee": 20,
-     "prize": 1000000.0,
-     "size": 58823,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199081352,
-     "name": "NFL Showdown $300K Flea Flicker [$50K to 1st] (HOU @ PHI)",
-     "fee": 5,
-     "prize": 300000.0,
-     "size": 71343,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199081353,
-     "name": "NFL Showdown $150K Play-Action [20 Entry Max] (HOU @ PHI)",
-     "fee": 3,
-     "prize": 150000.0,
-     "size": 59453,
-     "per_user": 20,
-     "cash": false
-    },
-    {
-     "id": 199081367,
-     "name": "NFL Showdown $100K Spy [$20K to 1st, Single Entry] (HOU @ PHI)",
-     "fee": 100,
-     "prize": 100000.0,
-     "size": 1111,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199081356,
-     "name": "NFL Showdown $80K mini-MAX [150 Entry Max] (HOU @ PHI)",
-     "fee": 0.5,
-     "prize": 80000.0,
-     "size": 190249,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199081350,
-     "name": "NFL Showdown $70K Bootleg [$20K to 1st] (HOU @ PHI)",
-     "fee": 33,
-     "prize": 70000.0,
-     "size": 2473,
-     "per_user": 74,
-     "cash": false
-    },
-    {
-     "id": 199081394,
-     "name": "NFL Showdown $2 Double Up (HOU @ PHI)",
-     "fee": 2,
-     "prize": 2000.0,
-     "size": 1149,
-     "per_user": 20,
-     "cash": true
-    },
-    {
-     "id": 199081392,
-     "name": "NFL Showdown Single Entry $5 Double Up (HOU @ PHI)",
-     "fee": 5,
-     "prize": 3000.0,
-     "size": 689,
-     "per_user": 1,
-     "cash": true
-    },
-    {
-     "id": 199081395,
-     "name": "NFL Showdown Single Entry $2 Double Up (HOU @ PHI)",
-     "fee": 2,
-     "prize": 1000.0,
-     "size": 574,
-     "per_user": 1,
-     "cash": true
-    }
-   ]
-  },
-  {
-   "sport": "NFL",
-   "kind": "showdown",
-   "dg": 158539,
-   "label": "GB @ CHI Fri 1:00PM",
-   "url": "https://api.draftkings.com/draftgroups/v1/draftgroups/158539/draftables",
-   "contests": [
-    {
-     "id": 199069275,
-     "name": "NFL $200K Showdown Special [$50K to 1st] (GB @ CHI)",
-     "fee": 18,
-     "prize": 200000.0,
-     "size": 13071,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199069277,
-     "name": "NFL Showdown $25K Play-Action [20 Entry Max] (GB @ CHI)",
-     "fee": 3,
-     "prize": 25000.0,
-     "size": 9908,
-     "per_user": 20,
-     "cash": false
-    },
-    {
-     "id": 199069276,
-     "name": "NFL Showdown $22K Flea Flicker [$5K to 1st] (GB @ CHI)",
-     "fee": 5,
-     "prize": 22000.0,
-     "size": 5231,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199069290,
-     "name": "NFL Showdown $15K Huddle [Single Entry] (GB @ CHI)",
-     "fee": 5,
-     "prize": 15000.0,
-     "size": 3567,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199069286,
-     "name": "NFL Showdown $10K Spy [Single Entry] (GB @ CHI)",
-     "fee": 100,
-     "prize": 10000.0,
-     "size": 111,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199069274,
-     "name": "NFL Showdown $10K Bootleg [$2K to 1st] (GB @ CHI)",
-     "fee": 33,
-     "prize": 10000.0,
-     "size": 353,
-     "per_user": 10,
-     "cash": false
-    },
-    {
-     "id": 199069305,
-     "name": "NFL Showdown $2 Double Up (GB @ CHI)",
-     "fee": 2,
-     "prize": 1000.0,
-     "size": 574,
-     "per_user": 17,
-     "cash": true
-    },
-    {
-     "id": 199069303,
-     "name": "NFL Showdown Single Entry $5 Double Up (GB @ CHI)",
-     "fee": 5,
-     "prize": 1500.0,
-     "size": 344,
-     "per_user": 1,
-     "cash": true
-    },
-    {
-     "id": 199069301,
-     "name": "NFL Showdown Single Entry $10 Double Up (GB @ CHI)",
-     "fee": 10,
-     "prize": 1000.0,
-     "size": 114,
-     "per_user": 1,
-     "cash": true
-    }
-   ]
-  },
-  {
-   "sport": "NFL",
-   "kind": "showdown",
    "dg": 158540,
    "label": "BUF @ DEN Fri 4:30PM",
    "url": "https://api.draftkings.com/draftgroups/v1/draftgroups/158540/draftables",
    "contests": [
     {
      "id": 199068020,
-     "name": "NFL $300K Showdown Special [$100K to 1st] (BUF @ DEN)",
+     "name": "NFL $300K Mile High Miracle [$100K to 1st] (BUF @ DEN)",
      "fee": 20,
      "prize": 300000.0,
      "size": 17647,
-     "per_user": 150,
-     "cash": false
-    },
-    {
-     "id": 199068021,
-     "name": "NFL Showdown $30K Flea Flicker [$10K to 1st] (BUF @ DEN)",
-     "fee": 5,
-     "prize": 30000.0,
-     "size": 7134,
      "per_user": 150,
      "cash": false
     },
@@ -1215,6 +846,15 @@
      "cash": false
     },
     {
+     "id": 199068019,
+     "name": "NFL Showdown $15K Bootleg [$3K to 1st] (BUF @ DEN)",
+     "fee": 33,
+     "prize": 15000.0,
+     "size": 530,
+     "per_user": 15,
+     "cash": false
+    },
+    {
      "id": 199068031,
      "name": "NFL Showdown $15K Spy [Single Entry] (BUF @ DEN)",
      "fee": 100,
@@ -1224,12 +864,12 @@
      "cash": false
     },
     {
-     "id": 199068019,
-     "name": "NFL Showdown $15K Bootleg [$3K to 1st] (BUF @ DEN)",
-     "fee": 33,
-     "prize": 15000.0,
-     "size": 530,
-     "per_user": 15,
+     "id": 199068023,
+     "name": "NFL Showdown $12K First Down [20 Entry Max] (BUF @ DEN)",
+     "fee": 1,
+     "prize": 12000.0,
+     "size": 14268,
+     "per_user": 20,
      "cash": false
     },
     {
@@ -1287,21 +927,21 @@
      "cash": false
     },
     {
-     "id": 199069331,
-     "name": "NFL Showdown $40K Flea Flicker [$5K to 1st] (LAR @ SEA)",
-     "fee": 5,
-     "prize": 40000.0,
-     "size": 9512,
-     "per_user": 150,
-     "cash": false
-    },
-    {
      "id": 199069341,
      "name": "NFL Showdown $40K Spy [$10K to 1st, Single Entry] (LAR @ SEA)",
      "fee": 100,
      "prize": 40000.0,
      "size": 444,
      "per_user": 1,
+     "cash": false
+    },
+    {
+     "id": 199069331,
+     "name": "NFL Showdown $40K Flea Flicker [$5K to 1st] (LAR @ SEA)",
+     "fee": 5,
+     "prize": 40000.0,
+     "size": 9512,
+     "per_user": 150,
      "cash": false
     },
     {
@@ -1624,96 +1264,6 @@
   {
    "sport": "NFL",
    "kind": "showdown",
-   "dg": 158548,
-   "label": "NE @ NYJ Sun 1:00PM",
-   "url": "https://api.draftkings.com/draftgroups/v1/draftgroups/158548/draftables",
-   "contests": [
-    {
-     "id": 199106058,
-     "name": "NFL Showdown $6K Showdown Special [$2K to 1st] (NE @ NYJ)",
-     "fee": 12,
-     "prize": 6000.0,
-     "size": 588,
-     "per_user": 17,
-     "cash": false
-    },
-    {
-     "id": 199106060,
-     "name": "NFL Showdown $1.25K First Down [20 Entry Max] (NE @ NYJ)",
-     "fee": 1,
-     "prize": 1250.0,
-     "size": 1486,
-     "per_user": 20,
-     "cash": false
-    },
-    {
-     "id": 199106059,
-     "name": "NFL Showdown $1K Play-Action (NE @ NYJ)",
-     "fee": 3,
-     "prize": 1000.0,
-     "size": 396,
-     "per_user": 11,
-     "cash": false
-    },
-    {
-     "id": 199106063,
-     "name": "NFL Showdown $1K Huddle [Single Entry] (NE @ NYJ)",
-     "fee": 5,
-     "prize": 1000.0,
-     "size": 237,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199106055,
-     "name": "NFL Showdown $630 Spy [Single Entry, Top 2 Win] (NE @ NYJ)",
-     "fee": 100,
-     "prize": 630.0,
-     "size": 7,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199106056,
-     "name": "NFL Showdown $310 Chop Block [Single Entry] (NE @ NYJ)",
-     "fee": 50,
-     "prize": 310.0,
-     "size": 7,
-     "per_user": 1,
-     "cash": false
-    },
-    {
-     "id": 199106066,
-     "name": "NFL Showdown Single Entry $5 Double Up (NE @ NYJ)",
-     "fee": 5,
-     "prize": 200.0,
-     "size": 45,
-     "per_user": 1,
-     "cash": true
-    },
-    {
-     "id": 199105082,
-     "name": "NFL Showdown $5 Double Up (NE @ NYJ)",
-     "fee": 5,
-     "prize": 100.0,
-     "size": 23,
-     "per_user": 1,
-     "cash": true
-    },
-    {
-     "id": 199105081,
-     "name": "NFL Showdown $1 Double Up (NE @ NYJ)",
-     "fee": 1,
-     "prize": 20.0,
-     "size": 23,
-     "per_user": 1,
-     "cash": true
-    }
-   ]
-  },
-  {
-   "sport": "NFL",
-   "kind": "showdown",
    "dg": 158545,
    "label": "TB @ ATL Sun 1:00PM",
    "url": "https://api.draftkings.com/draftgroups/v1/draftgroups/158545/draftables",
@@ -1793,6 +1343,96 @@
     {
      "id": 199105048,
      "name": "NFL Showdown $1 Double Up (TB @ ATL)",
+     "fee": 1,
+     "prize": 20.0,
+     "size": 23,
+     "per_user": 1,
+     "cash": true
+    }
+   ]
+  },
+  {
+   "sport": "NFL",
+   "kind": "showdown",
+   "dg": 158548,
+   "label": "NE @ NYJ Sun 1:00PM",
+   "url": "https://api.draftkings.com/draftgroups/v1/draftgroups/158548/draftables",
+   "contests": [
+    {
+     "id": 199106058,
+     "name": "NFL Showdown $6K Showdown Special [$2K to 1st] (NE @ NYJ)",
+     "fee": 12,
+     "prize": 6000.0,
+     "size": 588,
+     "per_user": 17,
+     "cash": false
+    },
+    {
+     "id": 199106060,
+     "name": "NFL Showdown $1.25K First Down [20 Entry Max] (NE @ NYJ)",
+     "fee": 1,
+     "prize": 1250.0,
+     "size": 1486,
+     "per_user": 20,
+     "cash": false
+    },
+    {
+     "id": 199106059,
+     "name": "NFL Showdown $1K Play-Action (NE @ NYJ)",
+     "fee": 3,
+     "prize": 1000.0,
+     "size": 396,
+     "per_user": 11,
+     "cash": false
+    },
+    {
+     "id": 199106063,
+     "name": "NFL Showdown $1K Huddle [Single Entry] (NE @ NYJ)",
+     "fee": 5,
+     "prize": 1000.0,
+     "size": 237,
+     "per_user": 1,
+     "cash": false
+    },
+    {
+     "id": 199106055,
+     "name": "NFL Showdown $630 Spy [Single Entry, Top 2 Win] (NE @ NYJ)",
+     "fee": 100,
+     "prize": 630.0,
+     "size": 7,
+     "per_user": 1,
+     "cash": false
+    },
+    {
+     "id": 199106056,
+     "name": "NFL Showdown $310 Chop Block [Single Entry] (NE @ NYJ)",
+     "fee": 50,
+     "prize": 310.0,
+     "size": 7,
+     "per_user": 1,
+     "cash": false
+    },
+    {
+     "id": 199106066,
+     "name": "NFL Showdown Single Entry $5 Double Up (NE @ NYJ)",
+     "fee": 5,
+     "prize": 200.0,
+     "size": 45,
+     "per_user": 1,
+     "cash": true
+    },
+    {
+     "id": 199105082,
+     "name": "NFL Showdown $5 Double Up (NE @ NYJ)",
+     "fee": 5,
+     "prize": 100.0,
+     "size": 23,
+     "per_user": 1,
+     "cash": true
+    },
+    {
+     "id": 199105081,
+     "name": "NFL Showdown $1 Double Up (NE @ NYJ)",
      "fee": 1,
      "prize": 20.0,
      "size": 23,
